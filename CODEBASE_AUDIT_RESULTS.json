@@ -1,0 +1,3834 @@
+{
+  "timestamp": "2025-10-24T04:56:23.904Z",
+  "meo": {
+    "backend": {
+      "files": [
+        {
+          "name": "app.js",
+          "path": "app.js",
+          "lines": 79
+        },
+        {
+          "name": "google.js",
+          "path": "config/google.js",
+          "lines": 30
+        },
+        {
+          "name": "redis.js",
+          "path": "config/redis.js",
+          "lines": 89
+        },
+        {
+          "name": "campaignStatus.js",
+          "path": "constants/campaignStatus.js",
+          "lines": 52
+        },
+        {
+          "name": "apifyController.js",
+          "path": "controllers/apifyController.js",
+          "lines": 81
+        },
+        {
+          "name": "campaignLifecycleController.js",
+          "path": "controllers/campaignLifecycleController.js",
+          "lines": 805
+        },
+        {
+          "name": "emailCampaignsController.js",
+          "path": "controllers/emailCampaignsController.js",
+          "lines": 350
+        },
+        {
+          "name": "config.js",
+          "path": "core/spintax-v2/config.js",
+          "lines": 178
+        },
+        {
+          "name": "engine.js",
+          "path": "core/spintax-v2/engine.js",
+          "lines": 391
+        },
+        {
+          "name": "synonymMap.js",
+          "path": "core/spintax-v2/synonymMap.js",
+          "lines": 254
+        },
+        {
+          "name": "engine.test.js",
+          "path": "core/spintax-v2/tests/engine.test.js",
+          "lines": 159
+        },
+        {
+          "name": "integration.test.js",
+          "path": "core/spintax-v2/tests/integration.test.js",
+          "lines": 181
+        },
+        {
+          "name": "validator.test.js",
+          "path": "core/spintax-v2/tests/validator.test.js",
+          "lines": 245
+        },
+        {
+          "name": "validator.js",
+          "path": "core/spintax-v2/validator.js",
+          "lines": 405
+        },
+        {
+          "name": "connect.js",
+          "path": "db/connect.js",
+          "lines": 26
+        },
+        {
+          "name": "authenticateToken.js",
+          "path": "middlewares/authenticateToken.js",
+          "lines": 96
+        },
+        {
+          "name": "checkSubscription.js",
+          "path": "middlewares/checkSubscription.js",
+          "lines": 93
+        },
+        {
+          "name": "accounts.js",
+          "path": "routes/accounts.js",
+          "lines": 161
+        },
+        {
+          "name": "analytics.js",
+          "path": "routes/analytics.js",
+          "lines": 408
+        },
+        {
+          "name": "auth.js",
+          "path": "routes/auth.js",
+          "lines": 387
+        },
+        {
+          "name": "campaignData.js",
+          "path": "routes/campaignData.js",
+          "lines": 1187
+        },
+        {
+          "name": "cities.js",
+          "path": "routes/cities.js",
+          "lines": 39
+        },
+        {
+          "name": "emailCampaigns.js",
+          "path": "routes/emailCampaigns.js",
+          "lines": 4636
+        },
+        {
+          "name": "emailCampaigns.v3.js",
+          "path": "routes/emailCampaigns.v3.js",
+          "lines": 85
+        },
+        {
+          "name": "emailCampaigns.v4.js",
+          "path": "routes/emailCampaigns.v4.js",
+          "lines": 629
+        },
+        {
+          "name": "health.js",
+          "path": "routes/health.js",
+          "lines": 198
+        },
+        {
+          "name": "help.js",
+          "path": "routes/help.js",
+          "lines": 46
+        },
+        {
+          "name": "paymentPage.js",
+          "path": "routes/paymentPage.js",
+          "lines": 554
+        },
+        {
+          "name": "profile.js",
+          "path": "routes/profile.js",
+          "lines": 194
+        },
+        {
+          "name": "queue.js",
+          "path": "routes/queue.js",
+          "lines": 242
+        },
+        {
+          "name": "settings.js",
+          "path": "routes/settings.js",
+          "lines": 37
+        },
+        {
+          "name": "subscribepage.js",
+          "path": "routes/subscribepage.js",
+          "lines": 119
+        },
+        {
+          "name": "tasks.js",
+          "path": "routes/tasks.js",
+          "lines": 74
+        },
+        {
+          "name": "venues.js",
+          "path": "routes/venues.js",
+          "lines": 109
+        },
+        {
+          "name": "addSampleVenues.js",
+          "path": "scripts/addSampleVenues.js",
+          "lines": 98
+        },
+        {
+          "name": "queueTools.js",
+          "path": "scripts/queueTools.js",
+          "lines": 307
+        },
+        {
+          "name": "resume-campaigns.js",
+          "path": "scripts/resume-campaigns.js",
+          "lines": 50
+        },
+        {
+          "name": "warmAnalyticsCache.js",
+          "path": "scripts/warmAnalyticsCache.js",
+          "lines": 241
+        },
+        {
+          "name": "server.js",
+          "path": "server.js",
+          "lines": 1002
+        },
+        {
+          "name": "analyticsService.js",
+          "path": "services/analyticsService.js",
+          "lines": 460
+        },
+        {
+          "name": "apifyService.js",
+          "path": "services/apifyService.js",
+          "lines": 207
+        },
+        {
+          "name": "campaignDataService.js",
+          "path": "services/campaignDataService.js",
+          "lines": 290
+        },
+        {
+          "name": "campaignService.js",
+          "path": "services/campaignService.js",
+          "lines": 230
+        },
+        {
+          "name": "emailSendingService.js",
+          "path": "services/emailSendingService.js",
+          "lines": 326
+        },
+        {
+          "name": "firestoreService.js",
+          "path": "services/firestoreService.js",
+          "lines": 207
+        },
+        {
+          "name": "gmailClient.js",
+          "path": "services/gmailClient.js",
+          "lines": 77
+        },
+        {
+          "name": "gmailManagementService.js",
+          "path": "services/gmailManagementService.js",
+          "lines": 311
+        },
+        {
+          "name": "analyticsQueue.js",
+          "path": "services/queue/analyticsQueue.js",
+          "lines": 251
+        },
+        {
+          "name": "jobHandlers.js",
+          "path": "services/queue/jobHandlers.js",
+          "lines": 258
+        },
+        {
+          "name": "queueInit.js",
+          "path": "services/queue/queueInit.js",
+          "lines": 95
+        },
+        {
+          "name": "queueWorker.js",
+          "path": "services/queue/queueWorker.js",
+          "lines": 153
+        },
+        {
+          "name": "quotaService.js",
+          "path": "services/quotaService.js",
+          "lines": 147
+        },
+        {
+          "name": "recipientProcessingService.js",
+          "path": "services/recipientProcessingService.js",
+          "lines": 411
+        },
+        {
+          "name": "test-phase3-modules.js",
+          "path": "test-phase3-modules.js",
+          "lines": 41
+        },
+        {
+          "name": "auditLogger.js",
+          "path": "utils/auditLogger.js",
+          "lines": 221
+        },
+        {
+          "name": "cache.js",
+          "path": "utils/cache.js",
+          "lines": 231
+        },
+        {
+          "name": "cacheManager.js",
+          "path": "utils/cacheManager.js",
+          "lines": 196
+        },
+        {
+          "name": "campaignProgressWrapper.js",
+          "path": "utils/campaignProgressWrapper.js",
+          "lines": 74
+        },
+        {
+          "name": "campaignSummary.js",
+          "path": "utils/campaignSummary.js",
+          "lines": 381
+        },
+        {
+          "name": "quotaCounter.js",
+          "path": "utils/quotaCounter.js",
+          "lines": 329
+        },
+        {
+          "name": "campaignValidation.js",
+          "path": "validators/campaignValidation.js",
+          "lines": 171
+        }
+      ],
+      "totalLines": 19384,
+      "structure": {
+        "config": {
+          "files": [
+            {
+              "name": "google.js",
+              "path": "config/google.js",
+              "lines": 30
+            },
+            {
+              "name": "redis.js",
+              "path": "config/redis.js",
+              "lines": 89
+            }
+          ],
+          "totalLines": 119,
+          "structure": {}
+        },
+        "constants": {
+          "files": [
+            {
+              "name": "campaignStatus.js",
+              "path": "constants/campaignStatus.js",
+              "lines": 52
+            }
+          ],
+          "totalLines": 52,
+          "structure": {}
+        },
+        "controllers": {
+          "files": [
+            {
+              "name": "apifyController.js",
+              "path": "controllers/apifyController.js",
+              "lines": 81
+            },
+            {
+              "name": "campaignLifecycleController.js",
+              "path": "controllers/campaignLifecycleController.js",
+              "lines": 805
+            },
+            {
+              "name": "emailCampaignsController.js",
+              "path": "controllers/emailCampaignsController.js",
+              "lines": 350
+            }
+          ],
+          "totalLines": 1236,
+          "structure": {}
+        },
+        "core": {
+          "files": [
+            {
+              "name": "config.js",
+              "path": "core/spintax-v2/config.js",
+              "lines": 178
+            },
+            {
+              "name": "engine.js",
+              "path": "core/spintax-v2/engine.js",
+              "lines": 391
+            },
+            {
+              "name": "synonymMap.js",
+              "path": "core/spintax-v2/synonymMap.js",
+              "lines": 254
+            },
+            {
+              "name": "engine.test.js",
+              "path": "core/spintax-v2/tests/engine.test.js",
+              "lines": 159
+            },
+            {
+              "name": "integration.test.js",
+              "path": "core/spintax-v2/tests/integration.test.js",
+              "lines": 181
+            },
+            {
+              "name": "validator.test.js",
+              "path": "core/spintax-v2/tests/validator.test.js",
+              "lines": 245
+            },
+            {
+              "name": "validator.js",
+              "path": "core/spintax-v2/validator.js",
+              "lines": 405
+            }
+          ],
+          "totalLines": 1813,
+          "structure": {
+            "spintax-v2": {
+              "files": [
+                {
+                  "name": "config.js",
+                  "path": "core/spintax-v2/config.js",
+                  "lines": 178
+                },
+                {
+                  "name": "engine.js",
+                  "path": "core/spintax-v2/engine.js",
+                  "lines": 391
+                },
+                {
+                  "name": "synonymMap.js",
+                  "path": "core/spintax-v2/synonymMap.js",
+                  "lines": 254
+                },
+                {
+                  "name": "engine.test.js",
+                  "path": "core/spintax-v2/tests/engine.test.js",
+                  "lines": 159
+                },
+                {
+                  "name": "integration.test.js",
+                  "path": "core/spintax-v2/tests/integration.test.js",
+                  "lines": 181
+                },
+                {
+                  "name": "validator.test.js",
+                  "path": "core/spintax-v2/tests/validator.test.js",
+                  "lines": 245
+                },
+                {
+                  "name": "validator.js",
+                  "path": "core/spintax-v2/validator.js",
+                  "lines": 405
+                }
+              ],
+              "totalLines": 1813,
+              "structure": {
+                "tests": {
+                  "files": [
+                    {
+                      "name": "engine.test.js",
+                      "path": "core/spintax-v2/tests/engine.test.js",
+                      "lines": 159
+                    },
+                    {
+                      "name": "integration.test.js",
+                      "path": "core/spintax-v2/tests/integration.test.js",
+                      "lines": 181
+                    },
+                    {
+                      "name": "validator.test.js",
+                      "path": "core/spintax-v2/tests/validator.test.js",
+                      "lines": 245
+                    }
+                  ],
+                  "totalLines": 585,
+                  "structure": {}
+                }
+              }
+            }
+          }
+        },
+        "db": {
+          "files": [
+            {
+              "name": "connect.js",
+              "path": "db/connect.js",
+              "lines": 26
+            }
+          ],
+          "totalLines": 26,
+          "structure": {}
+        },
+        "middlewares": {
+          "files": [
+            {
+              "name": "authenticateToken.js",
+              "path": "middlewares/authenticateToken.js",
+              "lines": 96
+            },
+            {
+              "name": "checkSubscription.js",
+              "path": "middlewares/checkSubscription.js",
+              "lines": 93
+            }
+          ],
+          "totalLines": 189,
+          "structure": {}
+        },
+        "routes": {
+          "files": [
+            {
+              "name": "accounts.js",
+              "path": "routes/accounts.js",
+              "lines": 161
+            },
+            {
+              "name": "analytics.js",
+              "path": "routes/analytics.js",
+              "lines": 408
+            },
+            {
+              "name": "auth.js",
+              "path": "routes/auth.js",
+              "lines": 387
+            },
+            {
+              "name": "campaignData.js",
+              "path": "routes/campaignData.js",
+              "lines": 1187
+            },
+            {
+              "name": "cities.js",
+              "path": "routes/cities.js",
+              "lines": 39
+            },
+            {
+              "name": "emailCampaigns.js",
+              "path": "routes/emailCampaigns.js",
+              "lines": 4636
+            },
+            {
+              "name": "emailCampaigns.v3.js",
+              "path": "routes/emailCampaigns.v3.js",
+              "lines": 85
+            },
+            {
+              "name": "emailCampaigns.v4.js",
+              "path": "routes/emailCampaigns.v4.js",
+              "lines": 629
+            },
+            {
+              "name": "health.js",
+              "path": "routes/health.js",
+              "lines": 198
+            },
+            {
+              "name": "help.js",
+              "path": "routes/help.js",
+              "lines": 46
+            },
+            {
+              "name": "paymentPage.js",
+              "path": "routes/paymentPage.js",
+              "lines": 554
+            },
+            {
+              "name": "profile.js",
+              "path": "routes/profile.js",
+              "lines": 194
+            },
+            {
+              "name": "queue.js",
+              "path": "routes/queue.js",
+              "lines": 242
+            },
+            {
+              "name": "settings.js",
+              "path": "routes/settings.js",
+              "lines": 37
+            },
+            {
+              "name": "subscribepage.js",
+              "path": "routes/subscribepage.js",
+              "lines": 119
+            },
+            {
+              "name": "tasks.js",
+              "path": "routes/tasks.js",
+              "lines": 74
+            },
+            {
+              "name": "venues.js",
+              "path": "routes/venues.js",
+              "lines": 109
+            }
+          ],
+          "totalLines": 9105,
+          "structure": {}
+        },
+        "scripts": {
+          "files": [
+            {
+              "name": "addSampleVenues.js",
+              "path": "scripts/addSampleVenues.js",
+              "lines": 98
+            },
+            {
+              "name": "queueTools.js",
+              "path": "scripts/queueTools.js",
+              "lines": 307
+            },
+            {
+              "name": "resume-campaigns.js",
+              "path": "scripts/resume-campaigns.js",
+              "lines": 50
+            },
+            {
+              "name": "warmAnalyticsCache.js",
+              "path": "scripts/warmAnalyticsCache.js",
+              "lines": 241
+            }
+          ],
+          "totalLines": 696,
+          "structure": {}
+        },
+        "services": {
+          "files": [
+            {
+              "name": "analyticsService.js",
+              "path": "services/analyticsService.js",
+              "lines": 460
+            },
+            {
+              "name": "apifyService.js",
+              "path": "services/apifyService.js",
+              "lines": 207
+            },
+            {
+              "name": "campaignDataService.js",
+              "path": "services/campaignDataService.js",
+              "lines": 290
+            },
+            {
+              "name": "campaignService.js",
+              "path": "services/campaignService.js",
+              "lines": 230
+            },
+            {
+              "name": "emailSendingService.js",
+              "path": "services/emailSendingService.js",
+              "lines": 326
+            },
+            {
+              "name": "firestoreService.js",
+              "path": "services/firestoreService.js",
+              "lines": 207
+            },
+            {
+              "name": "gmailClient.js",
+              "path": "services/gmailClient.js",
+              "lines": 77
+            },
+            {
+              "name": "gmailManagementService.js",
+              "path": "services/gmailManagementService.js",
+              "lines": 311
+            },
+            {
+              "name": "analyticsQueue.js",
+              "path": "services/queue/analyticsQueue.js",
+              "lines": 251
+            },
+            {
+              "name": "jobHandlers.js",
+              "path": "services/queue/jobHandlers.js",
+              "lines": 258
+            },
+            {
+              "name": "queueInit.js",
+              "path": "services/queue/queueInit.js",
+              "lines": 95
+            },
+            {
+              "name": "queueWorker.js",
+              "path": "services/queue/queueWorker.js",
+              "lines": 153
+            },
+            {
+              "name": "quotaService.js",
+              "path": "services/quotaService.js",
+              "lines": 147
+            },
+            {
+              "name": "recipientProcessingService.js",
+              "path": "services/recipientProcessingService.js",
+              "lines": 411
+            }
+          ],
+          "totalLines": 3423,
+          "structure": {
+            "queue": {
+              "files": [
+                {
+                  "name": "analyticsQueue.js",
+                  "path": "services/queue/analyticsQueue.js",
+                  "lines": 251
+                },
+                {
+                  "name": "jobHandlers.js",
+                  "path": "services/queue/jobHandlers.js",
+                  "lines": 258
+                },
+                {
+                  "name": "queueInit.js",
+                  "path": "services/queue/queueInit.js",
+                  "lines": 95
+                },
+                {
+                  "name": "queueWorker.js",
+                  "path": "services/queue/queueWorker.js",
+                  "lines": 153
+                }
+              ],
+              "totalLines": 757,
+              "structure": {}
+            }
+          }
+        },
+        "utils": {
+          "files": [
+            {
+              "name": "auditLogger.js",
+              "path": "utils/auditLogger.js",
+              "lines": 221
+            },
+            {
+              "name": "cache.js",
+              "path": "utils/cache.js",
+              "lines": 231
+            },
+            {
+              "name": "cacheManager.js",
+              "path": "utils/cacheManager.js",
+              "lines": 196
+            },
+            {
+              "name": "campaignProgressWrapper.js",
+              "path": "utils/campaignProgressWrapper.js",
+              "lines": 74
+            },
+            {
+              "name": "campaignSummary.js",
+              "path": "utils/campaignSummary.js",
+              "lines": 381
+            },
+            {
+              "name": "quotaCounter.js",
+              "path": "utils/quotaCounter.js",
+              "lines": 329
+            }
+          ],
+          "totalLines": 1432,
+          "structure": {}
+        },
+        "validators": {
+          "files": [
+            {
+              "name": "campaignValidation.js",
+              "path": "validators/campaignValidation.js",
+              "lines": 171
+            }
+          ],
+          "totalLines": 171,
+          "structure": {}
+        }
+      }
+    },
+    "frontend": {
+      "files": [
+        {
+          "name": "index.esm.js",
+          "path": "dataconnect-generated/js/default-connector/esm/index.esm.js",
+          "lines": 9
+        },
+        {
+          "name": "index.cjs.js",
+          "path": "dataconnect-generated/js/default-connector/index.cjs.js",
+          "lines": 10
+        },
+        {
+          "name": "updateVersion.js",
+          "path": "scripts/updateVersion.js",
+          "lines": 10
+        },
+        {
+          "name": "App.js",
+          "path": "src/App.js",
+          "lines": 85
+        },
+        {
+          "name": "App.test.js",
+          "path": "src/App.test.js",
+          "lines": 9
+        },
+        {
+          "name": "Analytics.js",
+          "path": "src/components/Analytics.js",
+          "lines": 386
+        },
+        {
+          "name": "AuthCallback.js",
+          "path": "src/components/AuthCallback.js",
+          "lines": 63
+        },
+        {
+          "name": "CampaignAuditLogs.js",
+          "path": "src/components/CampaignAuditLogs.js",
+          "lines": 272
+        },
+        {
+          "name": "Close.js",
+          "path": "src/components/Close.js",
+          "lines": 29
+        },
+        {
+          "name": "Dashboard.js",
+          "path": "src/components/Dashboard.js",
+          "lines": 352
+        },
+        {
+          "name": "EmailCampaigns.js",
+          "path": "src/components/EmailCampaigns.js",
+          "lines": 976
+        },
+        {
+          "name": "Form.js",
+          "path": "src/components/Form.js",
+          "lines": 96
+        },
+        {
+          "name": "Help.js",
+          "path": "src/components/Help.js",
+          "lines": 78
+        },
+        {
+          "name": "LandingPage.js",
+          "path": "src/components/LandingPage.js",
+          "lines": 115
+        },
+        {
+          "name": "ManageAccounts.js",
+          "path": "src/components/ManageAccounts.js",
+          "lines": 310
+        },
+        {
+          "name": "PaymentPage.js",
+          "path": "src/components/PaymentPage.js",
+          "lines": 745
+        },
+        {
+          "name": "PrivacyPolicy.js",
+          "path": "src/components/PrivacyPolicy.js",
+          "lines": 136
+        },
+        {
+          "name": "Profile.js",
+          "path": "src/components/Profile.js",
+          "lines": 215
+        },
+        {
+          "name": "Settings.js",
+          "path": "src/components/Settings.js",
+          "lines": 133
+        },
+        {
+          "name": "Sidebar.js",
+          "path": "src/components/Sidebar.js",
+          "lines": 101
+        },
+        {
+          "name": "SubscribePage.js",
+          "path": "src/components/SubscribePage.js",
+          "lines": 350
+        },
+        {
+          "name": "Tasks.js",
+          "path": "src/components/Tasks.js",
+          "lines": 161
+        },
+        {
+          "name": "TermsOfService.js",
+          "path": "src/components/TermsOfService.js",
+          "lines": 108
+        },
+        {
+          "name": "TestStripe.js",
+          "path": "src/components/TestStripe.js",
+          "lines": 42
+        },
+        {
+          "name": "VenueList.js",
+          "path": "src/components/VenueList.js",
+          "lines": 71
+        },
+        {
+          "name": "CampaignDetailsModal.js",
+          "path": "src/components/campaigns/CampaignDetailsModal.js",
+          "lines": 101
+        },
+        {
+          "name": "CreateCampaignModal.js",
+          "path": "src/components/campaigns/CreateCampaignModal.js",
+          "lines": 286
+        },
+        {
+          "name": "GmailAccountModal.js",
+          "path": "src/components/campaigns/GmailAccountModal.js",
+          "lines": 56
+        },
+        {
+          "name": "NewDailyQuota.js",
+          "path": "src/components/campaigns/NewDailyQuota.js",
+          "lines": 61
+        },
+        {
+          "name": "SpintaxPreviewModal.js",
+          "path": "src/components/campaigns/SpintaxPreviewModal.js",
+          "lines": 137
+        },
+        {
+          "name": "campaignTableColumns.js",
+          "path": "src/components/campaigns/campaignTableColumns.js",
+          "lines": 264
+        },
+        {
+          "name": "api.js",
+          "path": "src/config/api.js",
+          "lines": 6
+        },
+        {
+          "name": "appVersion.js",
+          "path": "src/config/appVersion.js",
+          "lines": 4
+        },
+        {
+          "name": "featureFlags.js",
+          "path": "src/config/featureFlags.js",
+          "lines": 72
+        },
+        {
+          "name": "queryClient.js",
+          "path": "src/config/queryClient.js",
+          "lines": 132
+        },
+        {
+          "name": "campaignStatus.js",
+          "path": "src/constants/campaignStatus.js",
+          "lines": 42
+        },
+        {
+          "name": "config.js",
+          "path": "src/core/spintax-v2/config.js",
+          "lines": 193
+        },
+        {
+          "name": "engine.js",
+          "path": "src/core/spintax-v2/engine.js",
+          "lines": 395
+        },
+        {
+          "name": "synonymMap.js",
+          "path": "src/core/spintax-v2/synonymMap.js",
+          "lines": 268
+        },
+        {
+          "name": "engine.test.js",
+          "path": "src/core/spintax-v2/tests/engine.test.js",
+          "lines": 159
+        },
+        {
+          "name": "integration.test.js",
+          "path": "src/core/spintax-v2/tests/integration.test.js",
+          "lines": 181
+        },
+        {
+          "name": "validator.test.js",
+          "path": "src/core/spintax-v2/tests/validator.test.js",
+          "lines": 245
+        },
+        {
+          "name": "validator.js",
+          "path": "src/core/spintax-v2/validator.js",
+          "lines": 409
+        },
+        {
+          "name": "firebase.js",
+          "path": "src/firebase.js",
+          "lines": 27
+        },
+        {
+          "name": "useAnalytics.js",
+          "path": "src/hooks/useAnalytics.js",
+          "lines": 200
+        },
+        {
+          "name": "useCampaignData.js",
+          "path": "src/hooks/useCampaignData.js",
+          "lines": 622
+        },
+        {
+          "name": "index.js",
+          "path": "src/index.js",
+          "lines": 19
+        },
+        {
+          "name": "reportWebVitals.js",
+          "path": "src/reportWebVitals.js",
+          "lines": 14
+        },
+        {
+          "name": "auth.js",
+          "path": "src/services/auth.js",
+          "lines": 37
+        },
+        {
+          "name": "setupTests.js",
+          "path": "src/setupTests.js",
+          "lines": 6
+        },
+        {
+          "name": "axios.js",
+          "path": "src/utils/axios.js",
+          "lines": 76
+        },
+        {
+          "name": "regressionGuard.js",
+          "path": "src/utils/regressionGuard.js",
+          "lines": 365
+        },
+        {
+          "name": "spintax-v1-legacy.js",
+          "path": "src/utils/spintax-v1-legacy.js",
+          "lines": 213
+        },
+        {
+          "name": "versionCheck.js",
+          "path": "src/utils/versionCheck.js",
+          "lines": 15
+        }
+      ],
+      "totalLines": 9467,
+      "structure": {
+        "dataconnect": {
+          "files": [],
+          "totalLines": 0,
+          "structure": {
+            "connector": {
+              "files": [],
+              "totalLines": 0,
+              "structure": {}
+            },
+            "schema": {
+              "files": [],
+              "totalLines": 0,
+              "structure": {}
+            }
+          }
+        },
+        "dataconnect-generated": {
+          "files": [
+            {
+              "name": "index.esm.js",
+              "path": "dataconnect-generated/js/default-connector/esm/index.esm.js",
+              "lines": 9
+            },
+            {
+              "name": "index.cjs.js",
+              "path": "dataconnect-generated/js/default-connector/index.cjs.js",
+              "lines": 10
+            }
+          ],
+          "totalLines": 19,
+          "structure": {
+            "js": {
+              "files": [
+                {
+                  "name": "index.esm.js",
+                  "path": "dataconnect-generated/js/default-connector/esm/index.esm.js",
+                  "lines": 9
+                },
+                {
+                  "name": "index.cjs.js",
+                  "path": "dataconnect-generated/js/default-connector/index.cjs.js",
+                  "lines": 10
+                }
+              ],
+              "totalLines": 19,
+              "structure": {
+                "default-connector": {
+                  "files": [
+                    {
+                      "name": "index.esm.js",
+                      "path": "dataconnect-generated/js/default-connector/esm/index.esm.js",
+                      "lines": 9
+                    },
+                    {
+                      "name": "index.cjs.js",
+                      "path": "dataconnect-generated/js/default-connector/index.cjs.js",
+                      "lines": 10
+                    }
+                  ],
+                  "totalLines": 19,
+                  "structure": {
+                    "esm": {
+                      "files": [
+                        {
+                          "name": "index.esm.js",
+                          "path": "dataconnect-generated/js/default-connector/esm/index.esm.js",
+                          "lines": 9
+                        }
+                      ],
+                      "totalLines": 9,
+                      "structure": {}
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "docs": {
+          "files": [],
+          "totalLines": 0,
+          "structure": {
+            "history": {
+              "files": [],
+              "totalLines": 0,
+              "structure": {
+                "fixes": {
+                  "files": [],
+                  "totalLines": 0,
+                  "structure": {}
+                },
+                "phases": {
+                  "files": [],
+                  "totalLines": 0,
+                  "structure": {}
+                },
+                "verifications": {
+                  "files": [],
+                  "totalLines": 0,
+                  "structure": {}
+                }
+              }
+            }
+          }
+        },
+        "public": {
+          "files": [],
+          "totalLines": 0,
+          "structure": {}
+        },
+        "scripts": {
+          "files": [
+            {
+              "name": "updateVersion.js",
+              "path": "scripts/updateVersion.js",
+              "lines": 10
+            }
+          ],
+          "totalLines": 10,
+          "structure": {}
+        },
+        "src": {
+          "files": [
+            {
+              "name": "App.js",
+              "path": "src/App.js",
+              "lines": 85
+            },
+            {
+              "name": "App.test.js",
+              "path": "src/App.test.js",
+              "lines": 9
+            },
+            {
+              "name": "Analytics.js",
+              "path": "src/components/Analytics.js",
+              "lines": 386
+            },
+            {
+              "name": "AuthCallback.js",
+              "path": "src/components/AuthCallback.js",
+              "lines": 63
+            },
+            {
+              "name": "CampaignAuditLogs.js",
+              "path": "src/components/CampaignAuditLogs.js",
+              "lines": 272
+            },
+            {
+              "name": "Close.js",
+              "path": "src/components/Close.js",
+              "lines": 29
+            },
+            {
+              "name": "Dashboard.js",
+              "path": "src/components/Dashboard.js",
+              "lines": 352
+            },
+            {
+              "name": "EmailCampaigns.js",
+              "path": "src/components/EmailCampaigns.js",
+              "lines": 976
+            },
+            {
+              "name": "Form.js",
+              "path": "src/components/Form.js",
+              "lines": 96
+            },
+            {
+              "name": "Help.js",
+              "path": "src/components/Help.js",
+              "lines": 78
+            },
+            {
+              "name": "LandingPage.js",
+              "path": "src/components/LandingPage.js",
+              "lines": 115
+            },
+            {
+              "name": "ManageAccounts.js",
+              "path": "src/components/ManageAccounts.js",
+              "lines": 310
+            },
+            {
+              "name": "PaymentPage.js",
+              "path": "src/components/PaymentPage.js",
+              "lines": 745
+            },
+            {
+              "name": "PrivacyPolicy.js",
+              "path": "src/components/PrivacyPolicy.js",
+              "lines": 136
+            },
+            {
+              "name": "Profile.js",
+              "path": "src/components/Profile.js",
+              "lines": 215
+            },
+            {
+              "name": "Settings.js",
+              "path": "src/components/Settings.js",
+              "lines": 133
+            },
+            {
+              "name": "Sidebar.js",
+              "path": "src/components/Sidebar.js",
+              "lines": 101
+            },
+            {
+              "name": "SubscribePage.js",
+              "path": "src/components/SubscribePage.js",
+              "lines": 350
+            },
+            {
+              "name": "Tasks.js",
+              "path": "src/components/Tasks.js",
+              "lines": 161
+            },
+            {
+              "name": "TermsOfService.js",
+              "path": "src/components/TermsOfService.js",
+              "lines": 108
+            },
+            {
+              "name": "TestStripe.js",
+              "path": "src/components/TestStripe.js",
+              "lines": 42
+            },
+            {
+              "name": "VenueList.js",
+              "path": "src/components/VenueList.js",
+              "lines": 71
+            },
+            {
+              "name": "CampaignDetailsModal.js",
+              "path": "src/components/campaigns/CampaignDetailsModal.js",
+              "lines": 101
+            },
+            {
+              "name": "CreateCampaignModal.js",
+              "path": "src/components/campaigns/CreateCampaignModal.js",
+              "lines": 286
+            },
+            {
+              "name": "GmailAccountModal.js",
+              "path": "src/components/campaigns/GmailAccountModal.js",
+              "lines": 56
+            },
+            {
+              "name": "NewDailyQuota.js",
+              "path": "src/components/campaigns/NewDailyQuota.js",
+              "lines": 61
+            },
+            {
+              "name": "SpintaxPreviewModal.js",
+              "path": "src/components/campaigns/SpintaxPreviewModal.js",
+              "lines": 137
+            },
+            {
+              "name": "campaignTableColumns.js",
+              "path": "src/components/campaigns/campaignTableColumns.js",
+              "lines": 264
+            },
+            {
+              "name": "api.js",
+              "path": "src/config/api.js",
+              "lines": 6
+            },
+            {
+              "name": "appVersion.js",
+              "path": "src/config/appVersion.js",
+              "lines": 4
+            },
+            {
+              "name": "featureFlags.js",
+              "path": "src/config/featureFlags.js",
+              "lines": 72
+            },
+            {
+              "name": "queryClient.js",
+              "path": "src/config/queryClient.js",
+              "lines": 132
+            },
+            {
+              "name": "campaignStatus.js",
+              "path": "src/constants/campaignStatus.js",
+              "lines": 42
+            },
+            {
+              "name": "config.js",
+              "path": "src/core/spintax-v2/config.js",
+              "lines": 193
+            },
+            {
+              "name": "engine.js",
+              "path": "src/core/spintax-v2/engine.js",
+              "lines": 395
+            },
+            {
+              "name": "synonymMap.js",
+              "path": "src/core/spintax-v2/synonymMap.js",
+              "lines": 268
+            },
+            {
+              "name": "engine.test.js",
+              "path": "src/core/spintax-v2/tests/engine.test.js",
+              "lines": 159
+            },
+            {
+              "name": "integration.test.js",
+              "path": "src/core/spintax-v2/tests/integration.test.js",
+              "lines": 181
+            },
+            {
+              "name": "validator.test.js",
+              "path": "src/core/spintax-v2/tests/validator.test.js",
+              "lines": 245
+            },
+            {
+              "name": "validator.js",
+              "path": "src/core/spintax-v2/validator.js",
+              "lines": 409
+            },
+            {
+              "name": "firebase.js",
+              "path": "src/firebase.js",
+              "lines": 27
+            },
+            {
+              "name": "useAnalytics.js",
+              "path": "src/hooks/useAnalytics.js",
+              "lines": 200
+            },
+            {
+              "name": "useCampaignData.js",
+              "path": "src/hooks/useCampaignData.js",
+              "lines": 622
+            },
+            {
+              "name": "index.js",
+              "path": "src/index.js",
+              "lines": 19
+            },
+            {
+              "name": "reportWebVitals.js",
+              "path": "src/reportWebVitals.js",
+              "lines": 14
+            },
+            {
+              "name": "auth.js",
+              "path": "src/services/auth.js",
+              "lines": 37
+            },
+            {
+              "name": "setupTests.js",
+              "path": "src/setupTests.js",
+              "lines": 6
+            },
+            {
+              "name": "axios.js",
+              "path": "src/utils/axios.js",
+              "lines": 76
+            },
+            {
+              "name": "regressionGuard.js",
+              "path": "src/utils/regressionGuard.js",
+              "lines": 365
+            },
+            {
+              "name": "spintax-v1-legacy.js",
+              "path": "src/utils/spintax-v1-legacy.js",
+              "lines": 213
+            },
+            {
+              "name": "versionCheck.js",
+              "path": "src/utils/versionCheck.js",
+              "lines": 15
+            }
+          ],
+          "totalLines": 9438,
+          "structure": {
+            "components": {
+              "files": [
+                {
+                  "name": "Analytics.js",
+                  "path": "src/components/Analytics.js",
+                  "lines": 386
+                },
+                {
+                  "name": "AuthCallback.js",
+                  "path": "src/components/AuthCallback.js",
+                  "lines": 63
+                },
+                {
+                  "name": "CampaignAuditLogs.js",
+                  "path": "src/components/CampaignAuditLogs.js",
+                  "lines": 272
+                },
+                {
+                  "name": "Close.js",
+                  "path": "src/components/Close.js",
+                  "lines": 29
+                },
+                {
+                  "name": "Dashboard.js",
+                  "path": "src/components/Dashboard.js",
+                  "lines": 352
+                },
+                {
+                  "name": "EmailCampaigns.js",
+                  "path": "src/components/EmailCampaigns.js",
+                  "lines": 976
+                },
+                {
+                  "name": "Form.js",
+                  "path": "src/components/Form.js",
+                  "lines": 96
+                },
+                {
+                  "name": "Help.js",
+                  "path": "src/components/Help.js",
+                  "lines": 78
+                },
+                {
+                  "name": "LandingPage.js",
+                  "path": "src/components/LandingPage.js",
+                  "lines": 115
+                },
+                {
+                  "name": "ManageAccounts.js",
+                  "path": "src/components/ManageAccounts.js",
+                  "lines": 310
+                },
+                {
+                  "name": "PaymentPage.js",
+                  "path": "src/components/PaymentPage.js",
+                  "lines": 745
+                },
+                {
+                  "name": "PrivacyPolicy.js",
+                  "path": "src/components/PrivacyPolicy.js",
+                  "lines": 136
+                },
+                {
+                  "name": "Profile.js",
+                  "path": "src/components/Profile.js",
+                  "lines": 215
+                },
+                {
+                  "name": "Settings.js",
+                  "path": "src/components/Settings.js",
+                  "lines": 133
+                },
+                {
+                  "name": "Sidebar.js",
+                  "path": "src/components/Sidebar.js",
+                  "lines": 101
+                },
+                {
+                  "name": "SubscribePage.js",
+                  "path": "src/components/SubscribePage.js",
+                  "lines": 350
+                },
+                {
+                  "name": "Tasks.js",
+                  "path": "src/components/Tasks.js",
+                  "lines": 161
+                },
+                {
+                  "name": "TermsOfService.js",
+                  "path": "src/components/TermsOfService.js",
+                  "lines": 108
+                },
+                {
+                  "name": "TestStripe.js",
+                  "path": "src/components/TestStripe.js",
+                  "lines": 42
+                },
+                {
+                  "name": "VenueList.js",
+                  "path": "src/components/VenueList.js",
+                  "lines": 71
+                },
+                {
+                  "name": "CampaignDetailsModal.js",
+                  "path": "src/components/campaigns/CampaignDetailsModal.js",
+                  "lines": 101
+                },
+                {
+                  "name": "CreateCampaignModal.js",
+                  "path": "src/components/campaigns/CreateCampaignModal.js",
+                  "lines": 286
+                },
+                {
+                  "name": "GmailAccountModal.js",
+                  "path": "src/components/campaigns/GmailAccountModal.js",
+                  "lines": 56
+                },
+                {
+                  "name": "NewDailyQuota.js",
+                  "path": "src/components/campaigns/NewDailyQuota.js",
+                  "lines": 61
+                },
+                {
+                  "name": "SpintaxPreviewModal.js",
+                  "path": "src/components/campaigns/SpintaxPreviewModal.js",
+                  "lines": 137
+                },
+                {
+                  "name": "campaignTableColumns.js",
+                  "path": "src/components/campaigns/campaignTableColumns.js",
+                  "lines": 264
+                }
+              ],
+              "totalLines": 5644,
+              "structure": {
+                "campaigns": {
+                  "files": [
+                    {
+                      "name": "CampaignDetailsModal.js",
+                      "path": "src/components/campaigns/CampaignDetailsModal.js",
+                      "lines": 101
+                    },
+                    {
+                      "name": "CreateCampaignModal.js",
+                      "path": "src/components/campaigns/CreateCampaignModal.js",
+                      "lines": 286
+                    },
+                    {
+                      "name": "GmailAccountModal.js",
+                      "path": "src/components/campaigns/GmailAccountModal.js",
+                      "lines": 56
+                    },
+                    {
+                      "name": "NewDailyQuota.js",
+                      "path": "src/components/campaigns/NewDailyQuota.js",
+                      "lines": 61
+                    },
+                    {
+                      "name": "SpintaxPreviewModal.js",
+                      "path": "src/components/campaigns/SpintaxPreviewModal.js",
+                      "lines": 137
+                    },
+                    {
+                      "name": "campaignTableColumns.js",
+                      "path": "src/components/campaigns/campaignTableColumns.js",
+                      "lines": 264
+                    }
+                  ],
+                  "totalLines": 905,
+                  "structure": {}
+                },
+                "images": {
+                  "files": [],
+                  "totalLines": 0,
+                  "structure": {}
+                },
+                "styles": {
+                  "files": [],
+                  "totalLines": 0,
+                  "structure": {}
+                }
+              }
+            },
+            "config": {
+              "files": [
+                {
+                  "name": "api.js",
+                  "path": "src/config/api.js",
+                  "lines": 6
+                },
+                {
+                  "name": "appVersion.js",
+                  "path": "src/config/appVersion.js",
+                  "lines": 4
+                },
+                {
+                  "name": "featureFlags.js",
+                  "path": "src/config/featureFlags.js",
+                  "lines": 72
+                },
+                {
+                  "name": "queryClient.js",
+                  "path": "src/config/queryClient.js",
+                  "lines": 132
+                }
+              ],
+              "totalLines": 214,
+              "structure": {}
+            },
+            "constants": {
+              "files": [
+                {
+                  "name": "campaignStatus.js",
+                  "path": "src/constants/campaignStatus.js",
+                  "lines": 42
+                }
+              ],
+              "totalLines": 42,
+              "structure": {}
+            },
+            "core": {
+              "files": [
+                {
+                  "name": "config.js",
+                  "path": "src/core/spintax-v2/config.js",
+                  "lines": 193
+                },
+                {
+                  "name": "engine.js",
+                  "path": "src/core/spintax-v2/engine.js",
+                  "lines": 395
+                },
+                {
+                  "name": "synonymMap.js",
+                  "path": "src/core/spintax-v2/synonymMap.js",
+                  "lines": 268
+                },
+                {
+                  "name": "engine.test.js",
+                  "path": "src/core/spintax-v2/tests/engine.test.js",
+                  "lines": 159
+                },
+                {
+                  "name": "integration.test.js",
+                  "path": "src/core/spintax-v2/tests/integration.test.js",
+                  "lines": 181
+                },
+                {
+                  "name": "validator.test.js",
+                  "path": "src/core/spintax-v2/tests/validator.test.js",
+                  "lines": 245
+                },
+                {
+                  "name": "validator.js",
+                  "path": "src/core/spintax-v2/validator.js",
+                  "lines": 409
+                }
+              ],
+              "totalLines": 1850,
+              "structure": {
+                "spintax-v2": {
+                  "files": [
+                    {
+                      "name": "config.js",
+                      "path": "src/core/spintax-v2/config.js",
+                      "lines": 193
+                    },
+                    {
+                      "name": "engine.js",
+                      "path": "src/core/spintax-v2/engine.js",
+                      "lines": 395
+                    },
+                    {
+                      "name": "synonymMap.js",
+                      "path": "src/core/spintax-v2/synonymMap.js",
+                      "lines": 268
+                    },
+                    {
+                      "name": "engine.test.js",
+                      "path": "src/core/spintax-v2/tests/engine.test.js",
+                      "lines": 159
+                    },
+                    {
+                      "name": "integration.test.js",
+                      "path": "src/core/spintax-v2/tests/integration.test.js",
+                      "lines": 181
+                    },
+                    {
+                      "name": "validator.test.js",
+                      "path": "src/core/spintax-v2/tests/validator.test.js",
+                      "lines": 245
+                    },
+                    {
+                      "name": "validator.js",
+                      "path": "src/core/spintax-v2/validator.js",
+                      "lines": 409
+                    }
+                  ],
+                  "totalLines": 1850,
+                  "structure": {
+                    "tests": {
+                      "files": [
+                        {
+                          "name": "engine.test.js",
+                          "path": "src/core/spintax-v2/tests/engine.test.js",
+                          "lines": 159
+                        },
+                        {
+                          "name": "integration.test.js",
+                          "path": "src/core/spintax-v2/tests/integration.test.js",
+                          "lines": 181
+                        },
+                        {
+                          "name": "validator.test.js",
+                          "path": "src/core/spintax-v2/tests/validator.test.js",
+                          "lines": 245
+                        }
+                      ],
+                      "totalLines": 585,
+                      "structure": {}
+                    }
+                  }
+                }
+              }
+            },
+            "hooks": {
+              "files": [
+                {
+                  "name": "useAnalytics.js",
+                  "path": "src/hooks/useAnalytics.js",
+                  "lines": 200
+                },
+                {
+                  "name": "useCampaignData.js",
+                  "path": "src/hooks/useCampaignData.js",
+                  "lines": 622
+                }
+              ],
+              "totalLines": 822,
+              "structure": {}
+            },
+            "providers": {
+              "files": [],
+              "totalLines": 0,
+              "structure": {}
+            },
+            "services": {
+              "files": [
+                {
+                  "name": "auth.js",
+                  "path": "src/services/auth.js",
+                  "lines": 37
+                }
+              ],
+              "totalLines": 37,
+              "structure": {}
+            },
+            "utils": {
+              "files": [
+                {
+                  "name": "axios.js",
+                  "path": "src/utils/axios.js",
+                  "lines": 76
+                },
+                {
+                  "name": "regressionGuard.js",
+                  "path": "src/utils/regressionGuard.js",
+                  "lines": 365
+                },
+                {
+                  "name": "spintax-v1-legacy.js",
+                  "path": "src/utils/spintax-v1-legacy.js",
+                  "lines": 213
+                },
+                {
+                  "name": "versionCheck.js",
+                  "path": "src/utils/versionCheck.js",
+                  "lines": 15
+                }
+              ],
+              "totalLines": 669,
+              "structure": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "afc": {
+    "backend": {
+      "files": [
+        {
+          "name": "firebaseAdmin.js",
+          "path": "config/firebaseAdmin.js",
+          "lines": 28
+        },
+        {
+          "name": "firestore.js",
+          "path": "config/firestore.js",
+          "lines": 6
+        },
+        {
+          "name": "campaignController.js",
+          "path": "controllers/campaignController.js",
+          "lines": 67
+        },
+        {
+          "name": "emailCampaignsController.js",
+          "path": "controllers/emailCampaignsController.js",
+          "lines": 647
+        },
+        {
+          "name": "emailCampaignsController.v2.js",
+          "path": "controllers/emailCampaignsController.v2.js",
+          "lines": 499
+        },
+        {
+          "name": "gmailController.js",
+          "path": "controllers/gmailController.js",
+          "lines": 315
+        },
+        {
+          "name": "paymentController.js",
+          "path": "controllers/paymentController.js",
+          "lines": 602
+        },
+        {
+          "name": "config.js",
+          "path": "core/spintax-v2/config.js",
+          "lines": 178
+        },
+        {
+          "name": "engine.js",
+          "path": "core/spintax-v2/engine.js",
+          "lines": 391
+        },
+        {
+          "name": "synonymMap.js",
+          "path": "core/spintax-v2/synonymMap.js",
+          "lines": 254
+        },
+        {
+          "name": "validator.js",
+          "path": "core/spintax-v2/validator.js",
+          "lines": 405
+        },
+        {
+          "name": "index.js",
+          "path": "index.js",
+          "lines": 54
+        },
+        {
+          "name": "authenticateToken.js",
+          "path": "middleware/authenticateToken.js",
+          "lines": 25
+        },
+        {
+          "name": "verifyToken.js",
+          "path": "middleware/verifyToken.js",
+          "lines": 77
+        },
+        {
+          "name": "accounts-v2.js",
+          "path": "routes/accounts-v2.js",
+          "lines": 250
+        },
+        {
+          "name": "accounts.js",
+          "path": "routes/accounts.js",
+          "lines": 216
+        },
+        {
+          "name": "analytics.js",
+          "path": "routes/analytics.js",
+          "lines": 380
+        },
+        {
+          "name": "auth-v2.js",
+          "path": "routes/auth-v2.js",
+          "lines": 215
+        },
+        {
+          "name": "campaignRoutes.js",
+          "path": "routes/campaignRoutes.js",
+          "lines": 137
+        },
+        {
+          "name": "dashboard.js",
+          "path": "routes/dashboard.js",
+          "lines": 295
+        },
+        {
+          "name": "emailCampaignRoutes.js",
+          "path": "routes/emailCampaignRoutes.js",
+          "lines": 519
+        },
+        {
+          "name": "emailCampaignRoutes.v2.js",
+          "path": "routes/emailCampaignRoutes.v2.js",
+          "lines": 59
+        },
+        {
+          "name": "gmailRoutes.js",
+          "path": "routes/gmailRoutes.js",
+          "lines": 21
+        },
+        {
+          "name": "payment.js",
+          "path": "routes/payment.js",
+          "lines": 24
+        },
+        {
+          "name": "test-regression-fixes.js",
+          "path": "scripts/test-regression-fixes.js",
+          "lines": 144
+        },
+        {
+          "name": "verify-quota-counter.js",
+          "path": "scripts/verify-quota-counter.js",
+          "lines": 168
+        },
+        {
+          "name": "server.js",
+          "path": "server.js",
+          "lines": 298
+        },
+        {
+          "name": "analyticsService.js",
+          "path": "services/analyticsService.js",
+          "lines": 460
+        },
+        {
+          "name": "apifyService.js",
+          "path": "services/apifyService.js",
+          "lines": 55
+        },
+        {
+          "name": "gmailClient.js",
+          "path": "services/gmailClient.js",
+          "lines": 61
+        },
+        {
+          "name": "gmailClientV2.js",
+          "path": "services/gmailClientV2.js",
+          "lines": 220
+        },
+        {
+          "name": "gmailPayloadBuilder.js",
+          "path": "services/gmailPayloadBuilder.js",
+          "lines": 157
+        },
+        {
+          "name": "accountsRoute.test.js",
+          "path": "tests/accountsRoute.test.js",
+          "lines": 41
+        },
+        {
+          "name": "envCheck.test.js",
+          "path": "tests/envCheck.test.js",
+          "lines": 1
+        },
+        {
+          "name": "quotaCounter.js",
+          "path": "utils/quotaCounter.js",
+          "lines": 350
+        },
+        {
+          "name": "quotaService.js",
+          "path": "utils/quotaService.js",
+          "lines": 499
+        }
+      ],
+      "totalLines": 8118,
+      "structure": {
+        "config": {
+          "files": [
+            {
+              "name": "firebaseAdmin.js",
+              "path": "config/firebaseAdmin.js",
+              "lines": 28
+            },
+            {
+              "name": "firestore.js",
+              "path": "config/firestore.js",
+              "lines": 6
+            }
+          ],
+          "totalLines": 34,
+          "structure": {}
+        },
+        "controllers": {
+          "files": [
+            {
+              "name": "campaignController.js",
+              "path": "controllers/campaignController.js",
+              "lines": 67
+            },
+            {
+              "name": "emailCampaignsController.js",
+              "path": "controllers/emailCampaignsController.js",
+              "lines": 647
+            },
+            {
+              "name": "emailCampaignsController.v2.js",
+              "path": "controllers/emailCampaignsController.v2.js",
+              "lines": 499
+            },
+            {
+              "name": "gmailController.js",
+              "path": "controllers/gmailController.js",
+              "lines": 315
+            },
+            {
+              "name": "paymentController.js",
+              "path": "controllers/paymentController.js",
+              "lines": 602
+            }
+          ],
+          "totalLines": 2130,
+          "structure": {}
+        },
+        "core": {
+          "files": [
+            {
+              "name": "config.js",
+              "path": "core/spintax-v2/config.js",
+              "lines": 178
+            },
+            {
+              "name": "engine.js",
+              "path": "core/spintax-v2/engine.js",
+              "lines": 391
+            },
+            {
+              "name": "synonymMap.js",
+              "path": "core/spintax-v2/synonymMap.js",
+              "lines": 254
+            },
+            {
+              "name": "validator.js",
+              "path": "core/spintax-v2/validator.js",
+              "lines": 405
+            }
+          ],
+          "totalLines": 1228,
+          "structure": {
+            "spintax-v2": {
+              "files": [
+                {
+                  "name": "config.js",
+                  "path": "core/spintax-v2/config.js",
+                  "lines": 178
+                },
+                {
+                  "name": "engine.js",
+                  "path": "core/spintax-v2/engine.js",
+                  "lines": 391
+                },
+                {
+                  "name": "synonymMap.js",
+                  "path": "core/spintax-v2/synonymMap.js",
+                  "lines": 254
+                },
+                {
+                  "name": "validator.js",
+                  "path": "core/spintax-v2/validator.js",
+                  "lines": 405
+                }
+              ],
+              "totalLines": 1228,
+              "structure": {}
+            }
+          }
+        },
+        "middleware": {
+          "files": [
+            {
+              "name": "authenticateToken.js",
+              "path": "middleware/authenticateToken.js",
+              "lines": 25
+            },
+            {
+              "name": "verifyToken.js",
+              "path": "middleware/verifyToken.js",
+              "lines": 77
+            }
+          ],
+          "totalLines": 102,
+          "structure": {}
+        },
+        "routes": {
+          "files": [
+            {
+              "name": "accounts-v2.js",
+              "path": "routes/accounts-v2.js",
+              "lines": 250
+            },
+            {
+              "name": "accounts.js",
+              "path": "routes/accounts.js",
+              "lines": 216
+            },
+            {
+              "name": "analytics.js",
+              "path": "routes/analytics.js",
+              "lines": 380
+            },
+            {
+              "name": "auth-v2.js",
+              "path": "routes/auth-v2.js",
+              "lines": 215
+            },
+            {
+              "name": "campaignRoutes.js",
+              "path": "routes/campaignRoutes.js",
+              "lines": 137
+            },
+            {
+              "name": "dashboard.js",
+              "path": "routes/dashboard.js",
+              "lines": 295
+            },
+            {
+              "name": "emailCampaignRoutes.js",
+              "path": "routes/emailCampaignRoutes.js",
+              "lines": 519
+            },
+            {
+              "name": "emailCampaignRoutes.v2.js",
+              "path": "routes/emailCampaignRoutes.v2.js",
+              "lines": 59
+            },
+            {
+              "name": "gmailRoutes.js",
+              "path": "routes/gmailRoutes.js",
+              "lines": 21
+            },
+            {
+              "name": "payment.js",
+              "path": "routes/payment.js",
+              "lines": 24
+            }
+          ],
+          "totalLines": 2116,
+          "structure": {}
+        },
+        "scripts": {
+          "files": [
+            {
+              "name": "test-regression-fixes.js",
+              "path": "scripts/test-regression-fixes.js",
+              "lines": 144
+            },
+            {
+              "name": "verify-quota-counter.js",
+              "path": "scripts/verify-quota-counter.js",
+              "lines": 168
+            }
+          ],
+          "totalLines": 312,
+          "structure": {}
+        },
+        "services": {
+          "files": [
+            {
+              "name": "analyticsService.js",
+              "path": "services/analyticsService.js",
+              "lines": 460
+            },
+            {
+              "name": "apifyService.js",
+              "path": "services/apifyService.js",
+              "lines": 55
+            },
+            {
+              "name": "gmailClient.js",
+              "path": "services/gmailClient.js",
+              "lines": 61
+            },
+            {
+              "name": "gmailClientV2.js",
+              "path": "services/gmailClientV2.js",
+              "lines": 220
+            },
+            {
+              "name": "gmailPayloadBuilder.js",
+              "path": "services/gmailPayloadBuilder.js",
+              "lines": 157
+            }
+          ],
+          "totalLines": 953,
+          "structure": {}
+        },
+        "tests": {
+          "files": [
+            {
+              "name": "accountsRoute.test.js",
+              "path": "tests/accountsRoute.test.js",
+              "lines": 41
+            },
+            {
+              "name": "envCheck.test.js",
+              "path": "tests/envCheck.test.js",
+              "lines": 1
+            }
+          ],
+          "totalLines": 42,
+          "structure": {}
+        },
+        "utils": {
+          "files": [
+            {
+              "name": "quotaCounter.js",
+              "path": "utils/quotaCounter.js",
+              "lines": 350
+            },
+            {
+              "name": "quotaService.js",
+              "path": "utils/quotaService.js",
+              "lines": 499
+            }
+          ],
+          "totalLines": 849,
+          "structure": {}
+        }
+      }
+    },
+    "frontend": {
+      "files": [
+        {
+          "name": "App.js",
+          "path": "src/App.js",
+          "lines": 155
+        },
+        {
+          "name": "Analytics.js",
+          "path": "src/components/Analytics.js",
+          "lines": 353
+        },
+        {
+          "name": "AuthCallback.js",
+          "path": "src/components/AuthCallback.js",
+          "lines": 97
+        },
+        {
+          "name": "AuthCallbackV2.js",
+          "path": "src/components/AuthCallbackV2.js",
+          "lines": 125
+        },
+        {
+          "name": "Breadcrumbs.js",
+          "path": "src/components/Breadcrumbs.js",
+          "lines": 41
+        },
+        {
+          "name": "CreateCampaign.js",
+          "path": "src/components/CreateCampaign.js",
+          "lines": 1114
+        },
+        {
+          "name": "Dashboard.js",
+          "path": "src/components/Dashboard.js",
+          "lines": 285
+        },
+        {
+          "name": "Footer.js",
+          "path": "src/components/Footer.js",
+          "lines": 18
+        },
+        {
+          "name": "Headers.js",
+          "path": "src/components/Headers.js",
+          "lines": 12
+        },
+        {
+          "name": "Help.js",
+          "path": "src/components/Help.js",
+          "lines": 77
+        },
+        {
+          "name": "History.js",
+          "path": "src/components/History.js",
+          "lines": 117
+        },
+        {
+          "name": "Home.js",
+          "path": "src/components/Home.js",
+          "lines": 35
+        },
+        {
+          "name": "LandingPage.js",
+          "path": "src/components/LandingPage.js",
+          "lines": 89
+        },
+        {
+          "name": "Login.js",
+          "path": "src/components/Login.js",
+          "lines": 205
+        },
+        {
+          "name": "ManageAccounts.js",
+          "path": "src/components/ManageAccounts.js",
+          "lines": 250
+        },
+        {
+          "name": "PaymentPage.js",
+          "path": "src/components/PaymentPage.js",
+          "lines": 335
+        },
+        {
+          "name": "PricingPage.js",
+          "path": "src/components/PricingPage.js",
+          "lines": 73
+        },
+        {
+          "name": "PrivacyPolicy.js",
+          "path": "src/components/PrivacyPolicy.js",
+          "lines": 78
+        },
+        {
+          "name": "Profile.js",
+          "path": "src/components/Profile.js",
+          "lines": 95
+        },
+        {
+          "name": "Settings.js",
+          "path": "src/components/Settings.js",
+          "lines": 136
+        },
+        {
+          "name": "Sidebar.js",
+          "path": "src/components/Sidebar.js",
+          "lines": 100
+        },
+        {
+          "name": "Signup.js",
+          "path": "src/components/Signup.js",
+          "lines": 107
+        },
+        {
+          "name": "SpintaxPreview.js",
+          "path": "src/components/SpintaxPreview.js",
+          "lines": 52
+        },
+        {
+          "name": "SubscribePage.js",
+          "path": "src/components/SubscribePage.js",
+          "lines": 438
+        },
+        {
+          "name": "Tasks.js",
+          "path": "src/components/Tasks.js",
+          "lines": 28
+        },
+        {
+          "name": "TermsOfService.js",
+          "path": "src/components/TermsOfService.js",
+          "lines": 72
+        },
+        {
+          "name": "CampaignCancelled.js",
+          "path": "src/components/pages/CampaignCancelled.js",
+          "lines": 56
+        },
+        {
+          "name": "CampaignSuccess.js",
+          "path": "src/components/pages/CampaignSuccess.js",
+          "lines": 94
+        },
+        {
+          "name": "api.js",
+          "path": "src/config/api.js",
+          "lines": 3
+        },
+        {
+          "name": "AuthContext.js",
+          "path": "src/context/AuthContext.js",
+          "lines": 130
+        },
+        {
+          "name": "config.js",
+          "path": "src/core/spintax-v2/config.js",
+          "lines": 193
+        },
+        {
+          "name": "engine.js",
+          "path": "src/core/spintax-v2/engine.js",
+          "lines": 395
+        },
+        {
+          "name": "synonymMap.js",
+          "path": "src/core/spintax-v2/synonymMap.js",
+          "lines": 268
+        },
+        {
+          "name": "validator.js",
+          "path": "src/core/spintax-v2/validator.js",
+          "lines": 409
+        },
+        {
+          "name": "firebase.js",
+          "path": "src/firebase/firebase.js",
+          "lines": 23
+        },
+        {
+          "name": "useAnalytics.js",
+          "path": "src/hooks/useAnalytics.js",
+          "lines": 216
+        },
+        {
+          "name": "useCampaignData.js",
+          "path": "src/hooks/useCampaignData.js",
+          "lines": 435
+        },
+        {
+          "name": "index.js",
+          "path": "src/index.js",
+          "lines": 32
+        },
+        {
+          "name": "App.test.js",
+          "path": "src/utils/App.test.js",
+          "lines": 9
+        },
+        {
+          "name": "axiosAuth.js",
+          "path": "src/utils/axiosAuth.js",
+          "lines": 36
+        },
+        {
+          "name": "index.js",
+          "path": "src/utils/index.js",
+          "lines": 11
+        },
+        {
+          "name": "popupManager.js",
+          "path": "src/utils/popupManager.js",
+          "lines": 68
+        },
+        {
+          "name": "reportWebVitals.js",
+          "path": "src/utils/reportWebVitals.js",
+          "lines": 14
+        },
+        {
+          "name": "setupTests.js",
+          "path": "src/utils/setupTests.js",
+          "lines": 6
+        }
+      ],
+      "totalLines": 6885,
+      "structure": {
+        "public": {
+          "files": [],
+          "totalLines": 0,
+          "structure": {}
+        },
+        "src": {
+          "files": [
+            {
+              "name": "App.js",
+              "path": "src/App.js",
+              "lines": 155
+            },
+            {
+              "name": "Analytics.js",
+              "path": "src/components/Analytics.js",
+              "lines": 353
+            },
+            {
+              "name": "AuthCallback.js",
+              "path": "src/components/AuthCallback.js",
+              "lines": 97
+            },
+            {
+              "name": "AuthCallbackV2.js",
+              "path": "src/components/AuthCallbackV2.js",
+              "lines": 125
+            },
+            {
+              "name": "Breadcrumbs.js",
+              "path": "src/components/Breadcrumbs.js",
+              "lines": 41
+            },
+            {
+              "name": "CreateCampaign.js",
+              "path": "src/components/CreateCampaign.js",
+              "lines": 1114
+            },
+            {
+              "name": "Dashboard.js",
+              "path": "src/components/Dashboard.js",
+              "lines": 285
+            },
+            {
+              "name": "Footer.js",
+              "path": "src/components/Footer.js",
+              "lines": 18
+            },
+            {
+              "name": "Headers.js",
+              "path": "src/components/Headers.js",
+              "lines": 12
+            },
+            {
+              "name": "Help.js",
+              "path": "src/components/Help.js",
+              "lines": 77
+            },
+            {
+              "name": "History.js",
+              "path": "src/components/History.js",
+              "lines": 117
+            },
+            {
+              "name": "Home.js",
+              "path": "src/components/Home.js",
+              "lines": 35
+            },
+            {
+              "name": "LandingPage.js",
+              "path": "src/components/LandingPage.js",
+              "lines": 89
+            },
+            {
+              "name": "Login.js",
+              "path": "src/components/Login.js",
+              "lines": 205
+            },
+            {
+              "name": "ManageAccounts.js",
+              "path": "src/components/ManageAccounts.js",
+              "lines": 250
+            },
+            {
+              "name": "PaymentPage.js",
+              "path": "src/components/PaymentPage.js",
+              "lines": 335
+            },
+            {
+              "name": "PricingPage.js",
+              "path": "src/components/PricingPage.js",
+              "lines": 73
+            },
+            {
+              "name": "PrivacyPolicy.js",
+              "path": "src/components/PrivacyPolicy.js",
+              "lines": 78
+            },
+            {
+              "name": "Profile.js",
+              "path": "src/components/Profile.js",
+              "lines": 95
+            },
+            {
+              "name": "Settings.js",
+              "path": "src/components/Settings.js",
+              "lines": 136
+            },
+            {
+              "name": "Sidebar.js",
+              "path": "src/components/Sidebar.js",
+              "lines": 100
+            },
+            {
+              "name": "Signup.js",
+              "path": "src/components/Signup.js",
+              "lines": 107
+            },
+            {
+              "name": "SpintaxPreview.js",
+              "path": "src/components/SpintaxPreview.js",
+              "lines": 52
+            },
+            {
+              "name": "SubscribePage.js",
+              "path": "src/components/SubscribePage.js",
+              "lines": 438
+            },
+            {
+              "name": "Tasks.js",
+              "path": "src/components/Tasks.js",
+              "lines": 28
+            },
+            {
+              "name": "TermsOfService.js",
+              "path": "src/components/TermsOfService.js",
+              "lines": 72
+            },
+            {
+              "name": "CampaignCancelled.js",
+              "path": "src/components/pages/CampaignCancelled.js",
+              "lines": 56
+            },
+            {
+              "name": "CampaignSuccess.js",
+              "path": "src/components/pages/CampaignSuccess.js",
+              "lines": 94
+            },
+            {
+              "name": "api.js",
+              "path": "src/config/api.js",
+              "lines": 3
+            },
+            {
+              "name": "AuthContext.js",
+              "path": "src/context/AuthContext.js",
+              "lines": 130
+            },
+            {
+              "name": "config.js",
+              "path": "src/core/spintax-v2/config.js",
+              "lines": 193
+            },
+            {
+              "name": "engine.js",
+              "path": "src/core/spintax-v2/engine.js",
+              "lines": 395
+            },
+            {
+              "name": "synonymMap.js",
+              "path": "src/core/spintax-v2/synonymMap.js",
+              "lines": 268
+            },
+            {
+              "name": "validator.js",
+              "path": "src/core/spintax-v2/validator.js",
+              "lines": 409
+            },
+            {
+              "name": "firebase.js",
+              "path": "src/firebase/firebase.js",
+              "lines": 23
+            },
+            {
+              "name": "useAnalytics.js",
+              "path": "src/hooks/useAnalytics.js",
+              "lines": 216
+            },
+            {
+              "name": "useCampaignData.js",
+              "path": "src/hooks/useCampaignData.js",
+              "lines": 435
+            },
+            {
+              "name": "index.js",
+              "path": "src/index.js",
+              "lines": 32
+            },
+            {
+              "name": "App.test.js",
+              "path": "src/utils/App.test.js",
+              "lines": 9
+            },
+            {
+              "name": "axiosAuth.js",
+              "path": "src/utils/axiosAuth.js",
+              "lines": 36
+            },
+            {
+              "name": "index.js",
+              "path": "src/utils/index.js",
+              "lines": 11
+            },
+            {
+              "name": "popupManager.js",
+              "path": "src/utils/popupManager.js",
+              "lines": 68
+            },
+            {
+              "name": "reportWebVitals.js",
+              "path": "src/utils/reportWebVitals.js",
+              "lines": 14
+            },
+            {
+              "name": "setupTests.js",
+              "path": "src/utils/setupTests.js",
+              "lines": 6
+            }
+          ],
+          "totalLines": 6885,
+          "structure": {
+            "components": {
+              "files": [
+                {
+                  "name": "Analytics.js",
+                  "path": "src/components/Analytics.js",
+                  "lines": 353
+                },
+                {
+                  "name": "AuthCallback.js",
+                  "path": "src/components/AuthCallback.js",
+                  "lines": 97
+                },
+                {
+                  "name": "AuthCallbackV2.js",
+                  "path": "src/components/AuthCallbackV2.js",
+                  "lines": 125
+                },
+                {
+                  "name": "Breadcrumbs.js",
+                  "path": "src/components/Breadcrumbs.js",
+                  "lines": 41
+                },
+                {
+                  "name": "CreateCampaign.js",
+                  "path": "src/components/CreateCampaign.js",
+                  "lines": 1114
+                },
+                {
+                  "name": "Dashboard.js",
+                  "path": "src/components/Dashboard.js",
+                  "lines": 285
+                },
+                {
+                  "name": "Footer.js",
+                  "path": "src/components/Footer.js",
+                  "lines": 18
+                },
+                {
+                  "name": "Headers.js",
+                  "path": "src/components/Headers.js",
+                  "lines": 12
+                },
+                {
+                  "name": "Help.js",
+                  "path": "src/components/Help.js",
+                  "lines": 77
+                },
+                {
+                  "name": "History.js",
+                  "path": "src/components/History.js",
+                  "lines": 117
+                },
+                {
+                  "name": "Home.js",
+                  "path": "src/components/Home.js",
+                  "lines": 35
+                },
+                {
+                  "name": "LandingPage.js",
+                  "path": "src/components/LandingPage.js",
+                  "lines": 89
+                },
+                {
+                  "name": "Login.js",
+                  "path": "src/components/Login.js",
+                  "lines": 205
+                },
+                {
+                  "name": "ManageAccounts.js",
+                  "path": "src/components/ManageAccounts.js",
+                  "lines": 250
+                },
+                {
+                  "name": "PaymentPage.js",
+                  "path": "src/components/PaymentPage.js",
+                  "lines": 335
+                },
+                {
+                  "name": "PricingPage.js",
+                  "path": "src/components/PricingPage.js",
+                  "lines": 73
+                },
+                {
+                  "name": "PrivacyPolicy.js",
+                  "path": "src/components/PrivacyPolicy.js",
+                  "lines": 78
+                },
+                {
+                  "name": "Profile.js",
+                  "path": "src/components/Profile.js",
+                  "lines": 95
+                },
+                {
+                  "name": "Settings.js",
+                  "path": "src/components/Settings.js",
+                  "lines": 136
+                },
+                {
+                  "name": "Sidebar.js",
+                  "path": "src/components/Sidebar.js",
+                  "lines": 100
+                },
+                {
+                  "name": "Signup.js",
+                  "path": "src/components/Signup.js",
+                  "lines": 107
+                },
+                {
+                  "name": "SpintaxPreview.js",
+                  "path": "src/components/SpintaxPreview.js",
+                  "lines": 52
+                },
+                {
+                  "name": "SubscribePage.js",
+                  "path": "src/components/SubscribePage.js",
+                  "lines": 438
+                },
+                {
+                  "name": "Tasks.js",
+                  "path": "src/components/Tasks.js",
+                  "lines": 28
+                },
+                {
+                  "name": "TermsOfService.js",
+                  "path": "src/components/TermsOfService.js",
+                  "lines": 72
+                },
+                {
+                  "name": "CampaignCancelled.js",
+                  "path": "src/components/pages/CampaignCancelled.js",
+                  "lines": 56
+                },
+                {
+                  "name": "CampaignSuccess.js",
+                  "path": "src/components/pages/CampaignSuccess.js",
+                  "lines": 94
+                }
+              ],
+              "totalLines": 4482,
+              "structure": {
+                "pages": {
+                  "files": [
+                    {
+                      "name": "CampaignCancelled.js",
+                      "path": "src/components/pages/CampaignCancelled.js",
+                      "lines": 56
+                    },
+                    {
+                      "name": "CampaignSuccess.js",
+                      "path": "src/components/pages/CampaignSuccess.js",
+                      "lines": 94
+                    }
+                  ],
+                  "totalLines": 150,
+                  "structure": {}
+                },
+                "styles": {
+                  "files": [],
+                  "totalLines": 0,
+                  "structure": {}
+                }
+              }
+            },
+            "config": {
+              "files": [
+                {
+                  "name": "api.js",
+                  "path": "src/config/api.js",
+                  "lines": 3
+                }
+              ],
+              "totalLines": 3,
+              "structure": {}
+            },
+            "context": {
+              "files": [
+                {
+                  "name": "AuthContext.js",
+                  "path": "src/context/AuthContext.js",
+                  "lines": 130
+                }
+              ],
+              "totalLines": 130,
+              "structure": {}
+            },
+            "core": {
+              "files": [
+                {
+                  "name": "config.js",
+                  "path": "src/core/spintax-v2/config.js",
+                  "lines": 193
+                },
+                {
+                  "name": "engine.js",
+                  "path": "src/core/spintax-v2/engine.js",
+                  "lines": 395
+                },
+                {
+                  "name": "synonymMap.js",
+                  "path": "src/core/spintax-v2/synonymMap.js",
+                  "lines": 268
+                },
+                {
+                  "name": "validator.js",
+                  "path": "src/core/spintax-v2/validator.js",
+                  "lines": 409
+                }
+              ],
+              "totalLines": 1265,
+              "structure": {
+                "spintax-v2": {
+                  "files": [
+                    {
+                      "name": "config.js",
+                      "path": "src/core/spintax-v2/config.js",
+                      "lines": 193
+                    },
+                    {
+                      "name": "engine.js",
+                      "path": "src/core/spintax-v2/engine.js",
+                      "lines": 395
+                    },
+                    {
+                      "name": "synonymMap.js",
+                      "path": "src/core/spintax-v2/synonymMap.js",
+                      "lines": 268
+                    },
+                    {
+                      "name": "validator.js",
+                      "path": "src/core/spintax-v2/validator.js",
+                      "lines": 409
+                    }
+                  ],
+                  "totalLines": 1265,
+                  "structure": {}
+                }
+              }
+            },
+            "firebase": {
+              "files": [
+                {
+                  "name": "firebase.js",
+                  "path": "src/firebase/firebase.js",
+                  "lines": 23
+                }
+              ],
+              "totalLines": 23,
+              "structure": {}
+            },
+            "hooks": {
+              "files": [
+                {
+                  "name": "useAnalytics.js",
+                  "path": "src/hooks/useAnalytics.js",
+                  "lines": 216
+                },
+                {
+                  "name": "useCampaignData.js",
+                  "path": "src/hooks/useCampaignData.js",
+                  "lines": 435
+                }
+              ],
+              "totalLines": 651,
+              "structure": {}
+            },
+            "styles": {
+              "files": [],
+              "totalLines": 0,
+              "structure": {}
+            },
+            "utils": {
+              "files": [
+                {
+                  "name": "App.test.js",
+                  "path": "src/utils/App.test.js",
+                  "lines": 9
+                },
+                {
+                  "name": "axiosAuth.js",
+                  "path": "src/utils/axiosAuth.js",
+                  "lines": 36
+                },
+                {
+                  "name": "index.js",
+                  "path": "src/utils/index.js",
+                  "lines": 11
+                },
+                {
+                  "name": "popupManager.js",
+                  "path": "src/utils/popupManager.js",
+                  "lines": 68
+                },
+                {
+                  "name": "reportWebVitals.js",
+                  "path": "src/utils/reportWebVitals.js",
+                  "lines": 14
+                },
+                {
+                  "name": "setupTests.js",
+                  "path": "src/utils/setupTests.js",
+                  "lines": 6
+                }
+              ],
+              "totalLines": 144,
+              "structure": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "comparison": {
+    "common": [],
+    "meoOnly": [],
+    "afcOnly": [],
+    "duplicates": []
+  },
+  "backendComparison": {
+    "common": [
+      {
+        "path": "controllers/emailCampaignsController.js",
+        "meoLines": 350,
+        "afcLines": 647
+      },
+      {
+        "path": "core/spintax-v2/config.js",
+        "meoLines": 178,
+        "afcLines": 178
+      },
+      {
+        "path": "core/spintax-v2/engine.js",
+        "meoLines": 391,
+        "afcLines": 391
+      },
+      {
+        "path": "core/spintax-v2/synonymMap.js",
+        "meoLines": 254,
+        "afcLines": 254
+      },
+      {
+        "path": "core/spintax-v2/validator.js",
+        "meoLines": 405,
+        "afcLines": 405
+      },
+      {
+        "path": "routes/accounts.js",
+        "meoLines": 161,
+        "afcLines": 216
+      },
+      {
+        "path": "routes/analytics.js",
+        "meoLines": 408,
+        "afcLines": 380
+      },
+      {
+        "path": "server.js",
+        "meoLines": 1002,
+        "afcLines": 298
+      },
+      {
+        "path": "services/analyticsService.js",
+        "meoLines": 460,
+        "afcLines": 460
+      },
+      {
+        "path": "services/apifyService.js",
+        "meoLines": 207,
+        "afcLines": 55
+      },
+      {
+        "path": "services/gmailClient.js",
+        "meoLines": 77,
+        "afcLines": 61
+      },
+      {
+        "path": "utils/quotaCounter.js",
+        "meoLines": 329,
+        "afcLines": 350
+      }
+    ],
+    "meoOnly": [
+      {
+        "name": "app.js",
+        "path": "app.js",
+        "lines": 79
+      },
+      {
+        "name": "google.js",
+        "path": "config/google.js",
+        "lines": 30
+      },
+      {
+        "name": "redis.js",
+        "path": "config/redis.js",
+        "lines": 89
+      },
+      {
+        "name": "campaignStatus.js",
+        "path": "constants/campaignStatus.js",
+        "lines": 52
+      },
+      {
+        "name": "apifyController.js",
+        "path": "controllers/apifyController.js",
+        "lines": 81
+      },
+      {
+        "name": "campaignLifecycleController.js",
+        "path": "controllers/campaignLifecycleController.js",
+        "lines": 805
+      },
+      {
+        "name": "engine.test.js",
+        "path": "core/spintax-v2/tests/engine.test.js",
+        "lines": 159
+      },
+      {
+        "name": "integration.test.js",
+        "path": "core/spintax-v2/tests/integration.test.js",
+        "lines": 181
+      },
+      {
+        "name": "validator.test.js",
+        "path": "core/spintax-v2/tests/validator.test.js",
+        "lines": 245
+      },
+      {
+        "name": "connect.js",
+        "path": "db/connect.js",
+        "lines": 26
+      },
+      {
+        "name": "authenticateToken.js",
+        "path": "middlewares/authenticateToken.js",
+        "lines": 96
+      },
+      {
+        "name": "checkSubscription.js",
+        "path": "middlewares/checkSubscription.js",
+        "lines": 93
+      },
+      {
+        "name": "auth.js",
+        "path": "routes/auth.js",
+        "lines": 387
+      },
+      {
+        "name": "campaignData.js",
+        "path": "routes/campaignData.js",
+        "lines": 1187
+      },
+      {
+        "name": "cities.js",
+        "path": "routes/cities.js",
+        "lines": 39
+      },
+      {
+        "name": "emailCampaigns.js",
+        "path": "routes/emailCampaigns.js",
+        "lines": 4636
+      },
+      {
+        "name": "emailCampaigns.v3.js",
+        "path": "routes/emailCampaigns.v3.js",
+        "lines": 85
+      },
+      {
+        "name": "emailCampaigns.v4.js",
+        "path": "routes/emailCampaigns.v4.js",
+        "lines": 629
+      },
+      {
+        "name": "health.js",
+        "path": "routes/health.js",
+        "lines": 198
+      },
+      {
+        "name": "help.js",
+        "path": "routes/help.js",
+        "lines": 46
+      },
+      {
+        "name": "paymentPage.js",
+        "path": "routes/paymentPage.js",
+        "lines": 554
+      },
+      {
+        "name": "profile.js",
+        "path": "routes/profile.js",
+        "lines": 194
+      },
+      {
+        "name": "queue.js",
+        "path": "routes/queue.js",
+        "lines": 242
+      },
+      {
+        "name": "settings.js",
+        "path": "routes/settings.js",
+        "lines": 37
+      },
+      {
+        "name": "subscribepage.js",
+        "path": "routes/subscribepage.js",
+        "lines": 119
+      },
+      {
+        "name": "tasks.js",
+        "path": "routes/tasks.js",
+        "lines": 74
+      },
+      {
+        "name": "venues.js",
+        "path": "routes/venues.js",
+        "lines": 109
+      },
+      {
+        "name": "addSampleVenues.js",
+        "path": "scripts/addSampleVenues.js",
+        "lines": 98
+      },
+      {
+        "name": "queueTools.js",
+        "path": "scripts/queueTools.js",
+        "lines": 307
+      },
+      {
+        "name": "resume-campaigns.js",
+        "path": "scripts/resume-campaigns.js",
+        "lines": 50
+      },
+      {
+        "name": "warmAnalyticsCache.js",
+        "path": "scripts/warmAnalyticsCache.js",
+        "lines": 241
+      },
+      {
+        "name": "campaignDataService.js",
+        "path": "services/campaignDataService.js",
+        "lines": 290
+      },
+      {
+        "name": "campaignService.js",
+        "path": "services/campaignService.js",
+        "lines": 230
+      },
+      {
+        "name": "emailSendingService.js",
+        "path": "services/emailSendingService.js",
+        "lines": 326
+      },
+      {
+        "name": "firestoreService.js",
+        "path": "services/firestoreService.js",
+        "lines": 207
+      },
+      {
+        "name": "gmailManagementService.js",
+        "path": "services/gmailManagementService.js",
+        "lines": 311
+      },
+      {
+        "name": "analyticsQueue.js",
+        "path": "services/queue/analyticsQueue.js",
+        "lines": 251
+      },
+      {
+        "name": "jobHandlers.js",
+        "path": "services/queue/jobHandlers.js",
+        "lines": 258
+      },
+      {
+        "name": "queueInit.js",
+        "path": "services/queue/queueInit.js",
+        "lines": 95
+      },
+      {
+        "name": "queueWorker.js",
+        "path": "services/queue/queueWorker.js",
+        "lines": 153
+      },
+      {
+        "name": "quotaService.js",
+        "path": "services/quotaService.js",
+        "lines": 147
+      },
+      {
+        "name": "recipientProcessingService.js",
+        "path": "services/recipientProcessingService.js",
+        "lines": 411
+      },
+      {
+        "name": "test-phase3-modules.js",
+        "path": "test-phase3-modules.js",
+        "lines": 41
+      },
+      {
+        "name": "auditLogger.js",
+        "path": "utils/auditLogger.js",
+        "lines": 221
+      },
+      {
+        "name": "cache.js",
+        "path": "utils/cache.js",
+        "lines": 231
+      },
+      {
+        "name": "cacheManager.js",
+        "path": "utils/cacheManager.js",
+        "lines": 196
+      },
+      {
+        "name": "campaignProgressWrapper.js",
+        "path": "utils/campaignProgressWrapper.js",
+        "lines": 74
+      },
+      {
+        "name": "campaignSummary.js",
+        "path": "utils/campaignSummary.js",
+        "lines": 381
+      },
+      {
+        "name": "campaignValidation.js",
+        "path": "validators/campaignValidation.js",
+        "lines": 171
+      }
+    ],
+    "afcOnly": [
+      {
+        "name": "firebaseAdmin.js",
+        "path": "config/firebaseAdmin.js",
+        "lines": 28
+      },
+      {
+        "name": "firestore.js",
+        "path": "config/firestore.js",
+        "lines": 6
+      },
+      {
+        "name": "campaignController.js",
+        "path": "controllers/campaignController.js",
+        "lines": 67
+      },
+      {
+        "name": "emailCampaignsController.v2.js",
+        "path": "controllers/emailCampaignsController.v2.js",
+        "lines": 499
+      },
+      {
+        "name": "gmailController.js",
+        "path": "controllers/gmailController.js",
+        "lines": 315
+      },
+      {
+        "name": "paymentController.js",
+        "path": "controllers/paymentController.js",
+        "lines": 602
+      },
+      {
+        "name": "index.js",
+        "path": "index.js",
+        "lines": 54
+      },
+      {
+        "name": "authenticateToken.js",
+        "path": "middleware/authenticateToken.js",
+        "lines": 25
+      },
+      {
+        "name": "verifyToken.js",
+        "path": "middleware/verifyToken.js",
+        "lines": 77
+      },
+      {
+        "name": "accounts-v2.js",
+        "path": "routes/accounts-v2.js",
+        "lines": 250
+      },
+      {
+        "name": "auth-v2.js",
+        "path": "routes/auth-v2.js",
+        "lines": 215
+      },
+      {
+        "name": "campaignRoutes.js",
+        "path": "routes/campaignRoutes.js",
+        "lines": 137
+      },
+      {
+        "name": "dashboard.js",
+        "path": "routes/dashboard.js",
+        "lines": 295
+      },
+      {
+        "name": "emailCampaignRoutes.js",
+        "path": "routes/emailCampaignRoutes.js",
+        "lines": 519
+      },
+      {
+        "name": "emailCampaignRoutes.v2.js",
+        "path": "routes/emailCampaignRoutes.v2.js",
+        "lines": 59
+      },
+      {
+        "name": "gmailRoutes.js",
+        "path": "routes/gmailRoutes.js",
+        "lines": 21
+      },
+      {
+        "name": "payment.js",
+        "path": "routes/payment.js",
+        "lines": 24
+      },
+      {
+        "name": "test-regression-fixes.js",
+        "path": "scripts/test-regression-fixes.js",
+        "lines": 144
+      },
+      {
+        "name": "verify-quota-counter.js",
+        "path": "scripts/verify-quota-counter.js",
+        "lines": 168
+      },
+      {
+        "name": "gmailClientV2.js",
+        "path": "services/gmailClientV2.js",
+        "lines": 220
+      },
+      {
+        "name": "gmailPayloadBuilder.js",
+        "path": "services/gmailPayloadBuilder.js",
+        "lines": 157
+      },
+      {
+        "name": "accountsRoute.test.js",
+        "path": "tests/accountsRoute.test.js",
+        "lines": 41
+      },
+      {
+        "name": "envCheck.test.js",
+        "path": "tests/envCheck.test.js",
+        "lines": 1
+      },
+      {
+        "name": "quotaService.js",
+        "path": "utils/quotaService.js",
+        "lines": 499
+      }
+    ]
+  },
+  "frontendComparison": {
+    "common": [
+      {
+        "path": "src/App.js",
+        "meoLines": 85,
+        "afcLines": 155
+      },
+      {
+        "path": "src/components/Analytics.js",
+        "meoLines": 386,
+        "afcLines": 353
+      },
+      {
+        "path": "src/components/AuthCallback.js",
+        "meoLines": 63,
+        "afcLines": 97
+      },
+      {
+        "path": "src/components/Dashboard.js",
+        "meoLines": 352,
+        "afcLines": 285
+      },
+      {
+        "path": "src/components/Help.js",
+        "meoLines": 78,
+        "afcLines": 77
+      },
+      {
+        "path": "src/components/LandingPage.js",
+        "meoLines": 115,
+        "afcLines": 89
+      },
+      {
+        "path": "src/components/ManageAccounts.js",
+        "meoLines": 310,
+        "afcLines": 250
+      },
+      {
+        "path": "src/components/PaymentPage.js",
+        "meoLines": 745,
+        "afcLines": 335
+      },
+      {
+        "path": "src/components/PrivacyPolicy.js",
+        "meoLines": 136,
+        "afcLines": 78
+      },
+      {
+        "path": "src/components/Profile.js",
+        "meoLines": 215,
+        "afcLines": 95
+      },
+      {
+        "path": "src/components/Settings.js",
+        "meoLines": 133,
+        "afcLines": 136
+      },
+      {
+        "path": "src/components/Sidebar.js",
+        "meoLines": 101,
+        "afcLines": 100
+      },
+      {
+        "path": "src/components/SubscribePage.js",
+        "meoLines": 350,
+        "afcLines": 438
+      },
+      {
+        "path": "src/components/Tasks.js",
+        "meoLines": 161,
+        "afcLines": 28
+      },
+      {
+        "path": "src/components/TermsOfService.js",
+        "meoLines": 108,
+        "afcLines": 72
+      },
+      {
+        "path": "src/config/api.js",
+        "meoLines": 6,
+        "afcLines": 3
+      },
+      {
+        "path": "src/core/spintax-v2/config.js",
+        "meoLines": 193,
+        "afcLines": 193
+      },
+      {
+        "path": "src/core/spintax-v2/engine.js",
+        "meoLines": 395,
+        "afcLines": 395
+      },
+      {
+        "path": "src/core/spintax-v2/synonymMap.js",
+        "meoLines": 268,
+        "afcLines": 268
+      },
+      {
+        "path": "src/core/spintax-v2/validator.js",
+        "meoLines": 409,
+        "afcLines": 409
+      },
+      {
+        "path": "src/hooks/useAnalytics.js",
+        "meoLines": 200,
+        "afcLines": 216
+      },
+      {
+        "path": "src/hooks/useCampaignData.js",
+        "meoLines": 622,
+        "afcLines": 435
+      },
+      {
+        "path": "src/index.js",
+        "meoLines": 19,
+        "afcLines": 32
+      }
+    ],
+    "meoOnly": [
+      {
+        "name": "index.esm.js",
+        "path": "dataconnect-generated/js/default-connector/esm/index.esm.js",
+        "lines": 9
+      },
+      {
+        "name": "index.cjs.js",
+        "path": "dataconnect-generated/js/default-connector/index.cjs.js",
+        "lines": 10
+      },
+      {
+        "name": "updateVersion.js",
+        "path": "scripts/updateVersion.js",
+        "lines": 10
+      },
+      {
+        "name": "App.test.js",
+        "path": "src/App.test.js",
+        "lines": 9
+      },
+      {
+        "name": "CampaignAuditLogs.js",
+        "path": "src/components/CampaignAuditLogs.js",
+        "lines": 272
+      },
+      {
+        "name": "Close.js",
+        "path": "src/components/Close.js",
+        "lines": 29
+      },
+      {
+        "name": "EmailCampaigns.js",
+        "path": "src/components/EmailCampaigns.js",
+        "lines": 976
+      },
+      {
+        "name": "Form.js",
+        "path": "src/components/Form.js",
+        "lines": 96
+      },
+      {
+        "name": "TestStripe.js",
+        "path": "src/components/TestStripe.js",
+        "lines": 42
+      },
+      {
+        "name": "VenueList.js",
+        "path": "src/components/VenueList.js",
+        "lines": 71
+      },
+      {
+        "name": "CampaignDetailsModal.js",
+        "path": "src/components/campaigns/CampaignDetailsModal.js",
+        "lines": 101
+      },
+      {
+        "name": "CreateCampaignModal.js",
+        "path": "src/components/campaigns/CreateCampaignModal.js",
+        "lines": 286
+      },
+      {
+        "name": "GmailAccountModal.js",
+        "path": "src/components/campaigns/GmailAccountModal.js",
+        "lines": 56
+      },
+      {
+        "name": "NewDailyQuota.js",
+        "path": "src/components/campaigns/NewDailyQuota.js",
+        "lines": 61
+      },
+      {
+        "name": "SpintaxPreviewModal.js",
+        "path": "src/components/campaigns/SpintaxPreviewModal.js",
+        "lines": 137
+      },
+      {
+        "name": "campaignTableColumns.js",
+        "path": "src/components/campaigns/campaignTableColumns.js",
+        "lines": 264
+      },
+      {
+        "name": "appVersion.js",
+        "path": "src/config/appVersion.js",
+        "lines": 4
+      },
+      {
+        "name": "featureFlags.js",
+        "path": "src/config/featureFlags.js",
+        "lines": 72
+      },
+      {
+        "name": "queryClient.js",
+        "path": "src/config/queryClient.js",
+        "lines": 132
+      },
+      {
+        "name": "campaignStatus.js",
+        "path": "src/constants/campaignStatus.js",
+        "lines": 42
+      },
+      {
+        "name": "engine.test.js",
+        "path": "src/core/spintax-v2/tests/engine.test.js",
+        "lines": 159
+      },
+      {
+        "name": "integration.test.js",
+        "path": "src/core/spintax-v2/tests/integration.test.js",
+        "lines": 181
+      },
+      {
+        "name": "validator.test.js",
+        "path": "src/core/spintax-v2/tests/validator.test.js",
+        "lines": 245
+      },
+      {
+        "name": "firebase.js",
+        "path": "src/firebase.js",
+        "lines": 27
+      },
+      {
+        "name": "reportWebVitals.js",
+        "path": "src/reportWebVitals.js",
+        "lines": 14
+      },
+      {
+        "name": "auth.js",
+        "path": "src/services/auth.js",
+        "lines": 37
+      },
+      {
+        "name": "setupTests.js",
+        "path": "src/setupTests.js",
+        "lines": 6
+      },
+      {
+        "name": "axios.js",
+        "path": "src/utils/axios.js",
+        "lines": 76
+      },
+      {
+        "name": "regressionGuard.js",
+        "path": "src/utils/regressionGuard.js",
+        "lines": 365
+      },
+      {
+        "name": "spintax-v1-legacy.js",
+        "path": "src/utils/spintax-v1-legacy.js",
+        "lines": 213
+      },
+      {
+        "name": "versionCheck.js",
+        "path": "src/utils/versionCheck.js",
+        "lines": 15
+      }
+    ],
+    "afcOnly": [
+      {
+        "name": "AuthCallbackV2.js",
+        "path": "src/components/AuthCallbackV2.js",
+        "lines": 125
+      },
+      {
+        "name": "Breadcrumbs.js",
+        "path": "src/components/Breadcrumbs.js",
+        "lines": 41
+      },
+      {
+        "name": "CreateCampaign.js",
+        "path": "src/components/CreateCampaign.js",
+        "lines": 1114
+      },
+      {
+        "name": "Footer.js",
+        "path": "src/components/Footer.js",
+        "lines": 18
+      },
+      {
+        "name": "Headers.js",
+        "path": "src/components/Headers.js",
+        "lines": 12
+      },
+      {
+        "name": "History.js",
+        "path": "src/components/History.js",
+        "lines": 117
+      },
+      {
+        "name": "Home.js",
+        "path": "src/components/Home.js",
+        "lines": 35
+      },
+      {
+        "name": "Login.js",
+        "path": "src/components/Login.js",
+        "lines": 205
+      },
+      {
+        "name": "PricingPage.js",
+        "path": "src/components/PricingPage.js",
+        "lines": 73
+      },
+      {
+        "name": "Signup.js",
+        "path": "src/components/Signup.js",
+        "lines": 107
+      },
+      {
+        "name": "SpintaxPreview.js",
+        "path": "src/components/SpintaxPreview.js",
+        "lines": 52
+      },
+      {
+        "name": "CampaignCancelled.js",
+        "path": "src/components/pages/CampaignCancelled.js",
+        "lines": 56
+      },
+      {
+        "name": "CampaignSuccess.js",
+        "path": "src/components/pages/CampaignSuccess.js",
+        "lines": 94
+      },
+      {
+        "name": "AuthContext.js",
+        "path": "src/context/AuthContext.js",
+        "lines": 130
+      },
+      {
+        "name": "firebase.js",
+        "path": "src/firebase/firebase.js",
+        "lines": 23
+      },
+      {
+        "name": "App.test.js",
+        "path": "src/utils/App.test.js",
+        "lines": 9
+      },
+      {
+        "name": "axiosAuth.js",
+        "path": "src/utils/axiosAuth.js",
+        "lines": 36
+      },
+      {
+        "name": "index.js",
+        "path": "src/utils/index.js",
+        "lines": 11
+      },
+      {
+        "name": "popupManager.js",
+        "path": "src/utils/popupManager.js",
+        "lines": 68
+      },
+      {
+        "name": "reportWebVitals.js",
+        "path": "src/utils/reportWebVitals.js",
+        "lines": 14
+      },
+      {
+        "name": "setupTests.js",
+        "path": "src/utils/setupTests.js",
+        "lines": 6
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+/* ✅ Ensure styles apply only to the Privacy Policy page */
+.privacy-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f9f9f9; /* Light background */
+    color: #333; /* Ensure text is readable */
+}
+
+/* ✅ Ensure scrolling is possible */
+html, body {
+    height: 100%;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+}
+
+/* ✅ Header Styling */
+.privacy-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #001f3f; /* Dark Blue */
+    color: white;
+    padding: 15px 20px;
+}
+
+/* ✅ Logo */
+.logo {
+    height: 40px;
+}
+
+/* ✅ Navigation Menu */
+.privacy-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+    color: #4CAF50;
+}
+
+.nav-link.active {
+    text-decoration: underline;
+    color: #4CAF50;
+}
+
+/* ✅ Main Content */
+.privacy-content {
+    flex: 1; /* Allow content to expand naturally */
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    color: #333; /* Dark text for better readability */
+    overflow-y: auto; /* Ensure scrolling inside the content */
+}
+
+/* ✅ Footer */
+.privacy-footer {
+    text-align: center;
+    padding: 15px;
+    background: #001f3f; /* Dark footer */
+    color: white;
+    margin-top: auto;
+}
+
+/* ✅ Footer Navigation */
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding-bottom: 10px;
+}
+
+/* ✅ Footer Links */
+.footer-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+.footer-link:hover {
+    color: #4CAF50; /* Green hover effect */
+}
+
+/* ✅ Separator between links */
+.footer-separator {
+    color: white;
+    font-weight: bold;
+}

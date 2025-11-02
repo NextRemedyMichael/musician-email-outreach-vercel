@@ -1,0 +1,407 @@
+{
+  "auditDate": "2025-10-22T00:00:00Z",
+  "currentPhaseGuess": "Phase 3 → 4 Transition (Stuck in Safe Mode with Flags Disabled)",
+  "phases": {
+    "1": {
+      "name": "Unified Scaffold",
+      "status": "done",
+      "completionPercentage": 100,
+      "evidence": [
+        "backend/routes/unifiedCampaigns.js exists",
+        "backend/controllers/unifiedCampaignsController.js exists",
+        "backend/services/firestoreService.js exists",
+        "backend/services/quotaService.js exists",
+        "frontend/src/hooks/useUnifiedCampaigns.js exists",
+        "Route registration confirmed"
+      ],
+      "artifacts": {
+        "unifiedCampaignsRoute": "present",
+        "unifiedCampaignsController": "present",
+        "firestoreService": "present",
+        "quotaService": "present",
+        "gmailService": "present",
+        "useUnifiedCampaignsHook": "present"
+      }
+    },
+    "2": {
+      "name": "Parity Diagnostics",
+      "status": "done",
+      "completionPercentage": 100,
+      "evidence": [
+        "scripts/verifyEndpointParity.js exists",
+        "scripts/verifyUnifiedParity.js exists",
+        "PHASE2_PARITY_CHECK_INDEX.md documents issues",
+        "PHASE2_PARITY_ANALYSIS.md provides detailed analysis",
+        "PHASE2_PARITY_SUMMARY.md summarizes findings"
+      ],
+      "issuesFound": [
+        "Name field missing (fallback needed)",
+        "Timestamp format mismatch",
+        "completedAt field missing"
+      ],
+      "artifacts": {
+        "parityScript": "present",
+        "parityReports": "present"
+      }
+    },
+    "3": {
+      "name": "Parity Fixes",
+      "status": "done",
+      "completionPercentage": 100,
+      "evidence": [
+        "Name fallback implemented (lines 49-50, 84-85 in firestoreService.js)",
+        "ISO timestamp normalization applied (lines 52-54, 87-89, 151-152)",
+        "completedAt field added",
+        "PHASE3_PARITY_FIXES_COMPLETE.md documents all fixes",
+        "Parity verified at ≥95%"
+      ],
+      "fixes": {
+        "nameFallback": "implemented",
+        "isoTimestamps": "implemented",
+        "completedAtField": "implemented"
+      },
+      "artifacts": {
+        "fixesDocumentation": "present",
+        "parityVerification": "passed"
+      }
+    },
+    "4": {
+      "name": "Activation",
+      "status": "partial",
+      "completionPercentage": 50,
+      "evidence": [
+        "Feature flags exist in frontend/src/config/featureFlags.js",
+        "Conditional logic present in all components",
+        "Helper functions implemented",
+        "Runtime toggle function available"
+      ],
+      "missing": [
+        "All flags set to false (not activated)",
+        "No DevTools evidence of unified endpoint usage",
+        "getUserUid() bug in unifiedCampaignsController.js"
+      ],
+      "blockers": [
+        {
+          "type": "critical",
+          "description": "getUserUid(req) should be getUserUid(req.user.email)",
+          "locations": [
+            "backend/controllers/unifiedCampaignsController.js:26",
+            "backend/controllers/unifiedCampaignsController.js:75",
+            "backend/controllers/unifiedCampaignsController.js:133"
+          ]
+        },
+        {
+          "type": "critical",
+          "description": "Composite indexes not verified",
+          "requiredIndexes": ["sendLog: gmailAccount + sentAt"]
+        }
+      ],
+      "notes": "Infrastructure complete but not activated"
+    },
+    "5": {
+      "name": "Live Verification",
+      "status": "missing",
+      "completionPercentage": 0,
+      "evidence": [],
+      "missing": [
+        "Multi-user verification script",
+        "Live testing with multiple tokens",
+        "Legacy reference documentation",
+        "Cleanup preparation table"
+      ]
+    },
+    "6A": {
+      "name": "Safe Modular Activation",
+      "status": "partial",
+      "completionPercentage": 75,
+      "evidence": [
+        "Per-page feature flags defined",
+        "No cross-contamination verified",
+        "backend/routes/campaignData.js exists (433 lines)",
+        "backend/routes/dashboard.adapter.js exists",
+        "backend/routes/analytics.adapter.js exists",
+        "Supports mode=full|summary|aggregate"
+      ],
+      "missing": [
+        "appVersion.js not found",
+        "updateVersion.js not found",
+        "versionCheck.js not found",
+        "All flags set to false"
+      ],
+      "notes": "Architecture complete, flags disabled, version system missing"
+    }
+  },
+  "flags": {
+    "GLOBAL_UNIFIED_MODE": false,
+    "ENABLE_UNIFIED_EMAIL_CAMPAIGNS": false,
+    "ENABLE_UNIFIED_ANALYTICS": false,
+    "ENABLE_UNIFIED_DASHBOARD": false,
+    "ENABLE_REGRESSION_GUARD": false,
+    "computed": {
+      "emailCampaigns": false,
+      "analytics": false,
+      "dashboard": false,
+      "regressionGuard": false
+    }
+  },
+  "routes": {
+    "/api/unified-campaigns": {
+      "status": "present",
+      "type": "read",
+      "phase": "1",
+      "used": false,
+      "supersededBy": "/api/campaign-data"
+    },
+    "/api/campaign-data": {
+      "status": "present",
+      "type": "read",
+      "phase": "6A",
+      "used": false,
+      "modes": ["full", "summary", "aggregate"],
+      "reason": "flags disabled"
+    },
+    "/api/email-campaigns": {
+      "status": "present",
+      "type": "read+write",
+      "phase": "legacy",
+      "used": true,
+      "reason": "flags disabled, default endpoint"
+    },
+    "/api/email-campaigns/pending": {
+      "status": "present",
+      "type": "read",
+      "phase": "legacy",
+      "used": true,
+      "referencedBy": "frontend/src/hooks/useCampaigns.js:91"
+    },
+    "/api/dashboard": {
+      "status": "present",
+      "type": "read",
+      "phase": "legacy",
+      "used": true,
+      "reason": "flags disabled"
+    },
+    "/api/analytics": {
+      "status": "present",
+      "type": "read",
+      "phase": "legacy",
+      "used": true,
+      "reason": "flags disabled"
+    }
+  },
+  "indexRisks": [
+    {
+      "file": "backend/services/quotaService.js",
+      "line": 58,
+      "query": "collectionGroup('sendLog').where('gmailAccount','==').where('sentAt','>=')",
+      "needsIndex": true,
+      "indexKey": "gmailAccount + sentAt",
+      "indexType": "collectionGroup",
+      "riskLevel": "critical",
+      "errorCode": 9,
+      "errorMessage": "FAILED_PRECONDITION: The query requires an index"
+    },
+    {
+      "file": "backend/server.js",
+      "line": 36,
+      "query": "collectionGroup('sendLog').where('gmailAccount','==').where('sentAt','>=')",
+      "needsIndex": true,
+      "indexKey": "gmailAccount + sentAt",
+      "indexType": "collectionGroup",
+      "riskLevel": "critical"
+    },
+    {
+      "file": "backend/utils/quotaCounter.js",
+      "line": 166,
+      "query": "collectionGroup('sendLog').where('gmailAccount','==').where('sentAt','>=')",
+      "needsIndex": true,
+      "indexKey": "gmailAccount + sentAt",
+      "indexType": "collectionGroup",
+      "riskLevel": "critical"
+    },
+    {
+      "file": "backend/routes/auth.js",
+      "line": 23,
+      "query": "collectionGroup('sendLog').where('gmailAccount','==').where('sentAt','>=')",
+      "needsIndex": true,
+      "indexKey": "gmailAccount + sentAt",
+      "indexType": "collectionGroup",
+      "riskLevel": "critical"
+    }
+  ],
+  "herokuHazards": {
+    "indexMissing": {
+      "status": "present",
+      "riskLevel": "critical",
+      "locations": [
+        "backend/services/quotaService.js:58",
+        "backend/server.js:36",
+        "backend/utils/quotaCounter.js:166",
+        "backend/routes/auth.js:23"
+      ],
+      "errorPattern": "FAILED_PRECONDITION: The query requires an index",
+      "fix": "Deploy composite index for sendLog (gmailAccount + sentAt)"
+    },
+    "incomingMessageInWhere": {
+      "status": "present",
+      "riskLevel": "critical",
+      "locations": [
+        "backend/controllers/unifiedCampaignsController.js:26",
+        "backend/controllers/unifiedCampaignsController.js:75",
+        "backend/controllers/unifiedCampaignsController.js:133"
+      ],
+      "bug": "getUserUid(req) should be getUserUid(req.user.email)",
+      "errorPattern": "Value for argument \"value\" is not a valid Firestore document. Couldn't serialize object of type \"IncomingMessage\"",
+      "fix": "Change getUserUid(req) to req.user.uid || await getUserUid(req.user.email)"
+    },
+    "jwtNoKidFallback": {
+      "status": "present",
+      "riskLevel": "low",
+      "location": "backend/middlewares/authenticateToken.js:37-44",
+      "description": "Fallback mechanism handles tokens missing 'kid' claim",
+      "fix": "Already implemented"
+    },
+    "route404s": [
+      {
+        "route": "/api/email-campaigns/pending",
+        "status": "present",
+        "referencedBy": "frontend/src/hooks/useCampaigns.js:91",
+        "implementedAt": "backend/routes/emailCampaigns.js:2013",
+        "riskLevel": "none",
+        "notes": "Route exists, no 404 risk"
+      }
+    ]
+  },
+  "criticalBugs": [
+    {
+      "id": 1,
+      "severity": "critical",
+      "file": "backend/controllers/unifiedCampaignsController.js",
+      "lines": [26, 75, 133],
+      "description": "getUserUid() called with req object instead of req.user.email",
+      "impact": "Will crash with IncomingMessage serialization error",
+      "fix": "Change getUserUid(req) to req.user.uid || await getUserUid(req.user.email)"
+    },
+    {
+      "id": 2,
+      "severity": "critical",
+      "description": "Composite indexes not verified/deployed",
+      "impact": "All sendLog queries will fail with FAILED_PRECONDITION error",
+      "requiredIndexes": [
+        {
+          "collectionGroup": "sendLog",
+          "fields": [
+            {"fieldPath": "gmailAccount", "order": "ASCENDING"},
+            {"fieldPath": "sentAt", "order": "ASCENDING"}
+          ]
+        }
+      ],
+      "fix": "Deploy firebase indexes before enabling flags"
+    }
+  ],
+  "versionSystem": {
+    "appVersion": "missing",
+    "updateVersionScript": "missing",
+    "versionCheckUtil": "missing",
+    "packageJsonVersion": "0.1.0",
+    "prebuildScript": "missing",
+    "impact": "No automated cache-busting"
+  },
+  "readinessForActivation": {
+    "canEnableFlagsToday": false,
+    "criticalBlockers": 2,
+    "importantBlockers": 2,
+    "blockers": [
+      {
+        "priority": "critical",
+        "description": "Fix getUserUid() bug",
+        "estimatedTime": "15 minutes"
+      },
+      {
+        "priority": "critical",
+        "description": "Deploy composite indexes",
+        "estimatedTime": "2-4 hours (includes build time)"
+      },
+      {
+        "priority": "important",
+        "description": "Implement version system",
+        "estimatedTime": "30 minutes"
+      },
+      {
+        "priority": "important",
+        "description": "Multi-user verification",
+        "estimatedTime": "1-2 hours"
+      }
+    ],
+    "minimumRequiredBeforeActivation": [
+      "Fix getUserUid() bug",
+      "Deploy composite indexes",
+      "Verify indexes built and enabled"
+    ],
+    "recommendedBeforeActivation": [
+      "Implement version system",
+      "Multi-user verification testing"
+    ]
+  },
+  "performanceTargets": {
+    "codeComplexityReduction": {
+      "target": "-60%",
+      "metric": "Logical paths (5 endpoints → 1 endpoint)",
+      "measurable": false,
+      "reason": "Flags disabled"
+    },
+    "firestoreReadsReduction": {
+      "target": "-5%",
+      "metric": "Query count comparison",
+      "measurable": false,
+      "reason": "Flags disabled"
+    },
+    "dashboardQueryReduction": {
+      "target": "-20%",
+      "metric": "sendLogQuery=fallback optimization",
+      "measurable": false,
+      "reason": "Flags disabled"
+    },
+    "gmailDropdownLatency": {
+      "target": "<100ms",
+      "metric": "refetchOnWindowFocus: false",
+      "measurable": true,
+      "status": "likely achieved",
+      "notes": "Optimization present in code"
+    }
+  },
+  "nextActions": {
+    "immediate": [
+      "Apply Patch #1: Fix getUserUid() in unifiedCampaignsController.js",
+      "Deploy Patch #2: Composite indexes to Firestore",
+      "Verify indexes build completion"
+    ],
+    "shortTerm": [
+      "Apply Patch #3: Implement version system",
+      "Create multi-user verification script",
+      "Test unified endpoints with multiple tokens"
+    ],
+    "mediumTerm": [
+      "Enable ENABLE_UNIFIED_DASHBOARD = true",
+      "Monitor for 24-48 hours",
+      "Enable ENABLE_UNIFIED_ANALYTICS = true",
+      "Monitor for 24-48 hours",
+      "Enable ENABLE_UNIFIED_EMAIL_CAMPAIGNS = true"
+    ],
+    "longTerm": [
+      "Document remaining legacy references",
+      "Create safe removal plan",
+      "Execute Phase 5 verification",
+      "Measure performance improvements",
+      "Complete Phase 6A fully"
+    ]
+  },
+  "estimatedTimeline": {
+    "bugFixes": "15 minutes",
+    "indexDeployment": "2-4 hours",
+    "versionSystem": "30 minutes",
+    "gradualRollout": "3-5 days",
+    "totalToPhase6AComplete": "1-2 weeks"
+  }
+}
+

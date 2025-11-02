@@ -1,0 +1,664 @@
+/* ================ Base Styles ================ */
+.email-campaigns {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f6fa;
+  padding: 1rem;
+}
+
+/* ================ Header Section ================ */
+.campaigns-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  background-color: #001529;
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.campaigns-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.campaigns-header .ant-btn {
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.campaigns-header .ant-btn-primary {
+  background-color: #3498db;
+  border: none;
+  height: auto;
+  padding: 0.6rem 1.25rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.campaigns-header .ant-btn-primary:hover {
+  background-color: #2980b9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ================ Table Section ================ */
+.ant-table {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ant-table-thead > tr > th {
+  background-color: #f8f9fa !important;
+  font-weight: 600 !important;
+  color: #2c3e50;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.ant-table-tbody > tr > td {
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  color: #2c3e50;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: #fafafa !important;
+}
+
+.ant-space-item > .ant-btn {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.ant-btn-primary {
+  background-color: #3498db;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ant-btn-primary:hover {
+  background-color: #2980b9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ant-btn-danger {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ant-btn-danger:hover {
+  background-color: #c0392b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.ant-pagination {
+  margin: 1.5rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* ================ Status Indicators ================ */
+.payment-status-paid {
+  color: #52c41a;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+.payment-status-paid::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #52c41a;
+  margin-right: 6px;
+}
+
+.payment-status-unpaid {
+  color: #f5222d;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+.payment-status-unpaid::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #f5222d;
+  margin-right: 6px;
+}
+
+/* Pending payment status (treated same as unpaid) */
+.payment-status-pending {
+  color: #f5222d;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+}
+
+.payment-status-pending::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #f5222d;
+  margin-right: 6px;
+}
+
+/* ================ Modal Styles ================ */
+.ant-modal-content {
+  border-radius: 10px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.ant-modal-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 1rem 1.5rem;
+}
+
+.ant-modal-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2c3e50 !important;
+}
+
+.ant-modal-body {
+  padding: 1.5rem;
+}
+
+.ant-modal-footer {
+  padding: 1rem 1.5rem;
+  background-color: #f8f9fa;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+/* ================ Form Elements ================ */
+.ant-form-item-label > label {
+  color: #2c3e50 !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.ant-input,
+.ant-input-textarea {
+  border-radius: 6px;
+  border: 1px solid #d9d9d9;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+.ant-input:hover,
+.ant-input-textarea:hover {
+  border-color: #3498db;
+}
+
+.ant-input:focus,
+.ant-input-textarea:focus,
+.ant-input-focused,
+.ant-input-textarea-focused {
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+  outline: none;
+}
+
+.ant-form-item-extra {
+  color: #666666 !important;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+/* ================ Subscription Status Styles ================ */
+.subscription-status-btn {
+  background-color: #f6ffed;
+  border-color: #b7eb8f;
+  color: #52c41a;
+  cursor: default;
+  font-weight: 500;
+}
+
+.subscribe-btn {
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* ================ Responsive Design ================ */
+@media (max-width: 992px) {
+  .campaigns-header {
+    padding: 1rem;
+  }
+  
+  .ant-table-thead > tr > th,
+  .ant-table-tbody > tr > td {
+    padding: 0.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .email-campaigns {
+    padding: 0.75rem;
+    padding-bottom: 90px; /* Extra padding for mobile bottom nav (70px + 20px buffer) */
+  }
+  
+  .campaigns-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+  
+  .campaigns-header h1 {
+    font-size: 1.3rem;
+  }
+  
+  .ant-table {
+    font-size: 0.85rem;
+  }
+  
+  .ant-table-thead > tr > th {
+    font-size: 0.8rem;
+    padding: 0.5rem;
+  }
+  
+  .ant-table-tbody > tr > td {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+  }
+  
+  .ant-space {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  
+  .ant-space-item > .ant-btn {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+  }
+  
+  .ant-modal-body {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .ant-modal {
+    max-width: calc(100vw - 32px);
+    margin: 0 auto;
+  }
+  
+  .ant-modal-footer {
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+  }
+  
+  .ant-modal-footer .ant-btn {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* ================ Utility Classes ================ */
+.mb-0 {
+  margin-bottom: 0 !important;
+}
+
+.mt-1 {
+  margin-top: 0.5rem !important;
+}
+
+.text-center {
+  text-align: center !important;
+}
+
+/* ================ Spintax Preview Styles ================ */
+.spintax-preview-item {
+  position: relative;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #f0f0f0;
+  border-radius: 6px;
+  background-color: #fafafa;
+  transition: all 0.2s ease;
+}
+
+.spintax-preview-item:hover {
+  border-color: #d9d9d9;
+  background-color: #fff;
+}
+
+.spintax-use-btn {
+  position: absolute;
+  right: 1rem;
+  top: 1rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+}
+
+/* ================ Gmail Account Selection ================ */
+.gmail-account-selection {
+  padding: 0.5rem 0;
+}
+
+.gmail-account-selection p {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+.ant-select-selector {
+  border-radius: 6px !important;
+  min-height: 40px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Mobile-responsive table wrapper */
+@media (max-width: 768px) {
+  .responsive-table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .ant-table {
+    min-width: 600px; /* Forces horizontal scroll on small screens */
+  }
+}
+
+/* === Hide mobile cards by default === */
+.campaigns-cards-mobile {
+  display: none;
+}
+
+/* Keep all existing styles from emailcampaign.css unless explicitly modified */
+
+/* ================ Mobile-Optimized Card Layout ================ */
+@media (max-width: 768px) {
+  /* Hide desktop table */
+  .campaigns-table-desktop {
+    display: none;
+  }
+
+  /* Ensure mobile cards are shown */
+  .campaigns-cards-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem; /* Increased gap for better separation */
+  }
+
+  .campaign-card {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .campaign-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  /* ✅ AFC Pattern: Card header with title and payment status */
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #e0e0e0;
+    gap: 1rem;
+  }
+
+  .card-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c3e50;
+    line-height: 1.3;
+    flex: 1;
+  }
+
+  .campaign-card h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.2rem; /* Slightly larger for emphasis */
+    font-weight: 600;
+    color: #2c3e50;
+    line-height: 1.3;
+  }
+
+  .campaign-card p {
+    margin: 0.4rem 0;
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  /* ✅ AFC Pattern: Card info section with rows */
+  .card-info {
+    margin-bottom: 1rem;
+  }
+
+  .info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f0f0f0;
+    gap: 1rem;
+  }
+
+  .info-row:last-child {
+    border-bottom: none;
+  }
+
+  .info-row .label {
+    font-weight: 600;
+    color: #666;
+    font-size: 0.85rem;
+    min-width: 90px;
+    flex-shrink: 0;
+  }
+
+  .info-row .value {
+    text-align: right;
+    color: #2c3e50;
+    font-size: 0.9rem;
+    flex: 1;
+  }
+
+  /* Style for secondary info like createdAt */
+  .campaign-card .secondary-info {
+    color: #666;
+    font-size: 0.85rem;
+    font-style: italic;
+  }
+
+  /* Status indicators consistent with table */
+  .campaign-card .payment-status-paid,
+  .campaign-card .payment-status-unpaid {
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  .card-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  .card-actions .ant-btn {
+    width: 100%;
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+    min-height: 38px; /* Touch-friendly height */
+    border-radius: 6px;
+    line-height: 1.5;
+  }
+
+  /* Buttons in flex row (View Details + Delete side-by-side) */
+  .card-actions > div {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .card-actions > div .ant-btn {
+    flex: 1;
+  }
+}
+
+/* Further optimize for very small screens */
+@media (max-width: 576px) {
+  .campaign-card {
+    padding: 1rem;
+  }
+
+  .campaign-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .campaign-card p {
+    font-size: 0.85rem;
+  }
+
+  .card-actions .ant-btn {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.8rem;
+    min-height: 36px;
+  }
+}
+
+/* Optimize modals for mobile */
+@media (max-width: 768px) {
+  .ant-modal {
+    max-width: calc(100vw - 16px);
+    margin: 0 auto;
+  }
+
+  .ant-modal-body {
+    padding: 1rem;
+  }
+
+  .ant-modal-footer {
+    flex-direction: column-reverse;
+    gap: 0.75rem;
+    padding: 0.75rem;
+  }
+
+  .ant-modal-footer .ant-btn {
+    width: 100%;
+    min-height: 40px; /* Touch-friendly */
+    font-size: 0.9rem;
+  }
+
+  /* Spintax preview modal */
+  .spintax-preview-item {
+    padding: 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .spintax-use-btn {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.6rem;
+    right: 0.75rem;
+    top: 0.75rem;
+  }
+}
+
+/* Optimize form elements for mobile */
+@media (max-width: 768px) {
+  .ant-form-item {
+    margin-bottom: 1.25rem;
+  }
+
+  .ant-input,
+  .ant-input-textarea,
+  .ant-select-selector {
+    font-size: 0.9rem;
+    min-height: 42px; /* Touch-friendly */
+    padding: 0.5rem 0.75rem;
+  }
+
+  .ant-form-item-label > label {
+    font-size: 0.9rem;
+  }
+
+  .gmail-account-selection p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Optimize pagination for mobile */
+@media (max-width: 768px) {
+  .ant-pagination {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0.5rem;
+  }
+
+  .ant-pagination-item,
+  .ant-pagination-prev,
+  .ant-pagination-next {
+    min-width: 38px;
+    height: 38px;
+    line-height: 38px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Remove table scrolling on mobile */
+@media (max-width: 768px) {
+  .responsive-table-wrapper {
+    overflow-x: hidden;
+  }
+
+  /* Only hide the campaigns table on mobile, not the analytics table */
+  .campaigns-table-desktop .ant-table {
+    display: none;
+  }
+}
+/* ================ Campaign Details Modal Form Styles (AFC Parity) ================ */
+.ant-form-item-label > label,
+.field-label {
+  color: #2c3e50 !important;
+  font-weight: 700 !important;
+  font-size: 0.95rem !important;
+  margin-bottom: 0.5rem !important;
+  display: block !important;
+}
+
+.form-group {
+  margin-bottom: 1.5rem !important;
+}
+
+.form-group label {
+  display: block;
+  width: 100%;
+}

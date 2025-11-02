@@ -1,0 +1,40 @@
+# MEO Redundant Code Candidates (14,807 lines)
+# Generated from initial audit - now verifying each entry
+
+# === BACKUP FILES (13,405 lines) ===
+frontend/src/components/EmailCampaigns.js.phase3b-backup-1761249554
+frontend/src/components/EmailCampaigns.js.phase3b-step3-backup-1761251099
+frontend/src/components/EmailCampaigns.js.phase3b-step4-backup-1761251353
+frontend/src/components/EmailCampaigns.js.phase3b-step5-backup-1761252125
+frontend/src/components/EmailCampaigns.js.phase3b-step6-backup-1761252410
+frontend/src/components/EmailCampaigns.js.phase3b-step7-backup-1761252655
+frontend/src/index.js.bak2
+backend/routes/emailCampaigns.js.phase3-backup-1761247976
+backend/server.js.phase3-backup-1761248603
+
+# === VERSIONED ROUTE FILES (712 lines) ===
+backend/routes/emailCampaigns.v3.js
+backend/routes/emailCampaigns.v4.js
+
+# === UNUSED COMPONENTS (234 lines) ===
+frontend/src/components/TestStripe.js
+frontend/src/components/VenueList.js
+frontend/src/components/Close.js
+frontend/src/components/Form.js
+
+# === UNUSED UTILITY FILES (244 lines) ===
+backend/fix_email_loop.py
+backend/test-phase3-modules.js
+
+# === LEGACY SPINTAX (212 lines) ===
+frontend/src/utils/spintax-v1-legacy.js
+
+# === EMPTY CSS FILE (0 lines) ===
+frontend/src/components/styles/Close.css
+
+# === UNUSED IMAGES ===
+frontend/src/components/images/logonextremedy.png
+frontend/src/components/images/logonextremedy1.png
+
+# === EMPTY DIRECTORY ===
+# frontend/src/providers/ (will handle separately)

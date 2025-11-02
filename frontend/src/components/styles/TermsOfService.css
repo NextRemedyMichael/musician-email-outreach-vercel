@@ -1,0 +1,116 @@
+/* ✅ Ensure styles apply only to the Terms of Service page */
+.terms-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9; /* Light background */
+  color: #333; /* Dark text for readability */
+}
+
+/* ✅ Ensure scrolling is possible */
+html, body {
+  height: 100%;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+}
+
+/* ✅ Header Styling */
+.terms-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #001f3f; /* Dark Blue */
+  color: white;
+  padding: 15px 20px;
+}
+
+/* ✅ Logo */
+.logo {
+  height: 40px;
+}
+
+/* ✅ Navigation Menu */
+.terms-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+  color: #4CAF50;
+}
+
+.nav-link.active {
+  text-decoration: underline;
+  color: #4CAF50;
+}
+
+/* ✅ Main Content */
+.terms-content {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  color: #333;
+}
+
+/* ✅ Last Updated Date */
+.terms-date {
+  font-style: italic;
+  color: #555;
+}
+
+/* ✅ Links Inside the Terms */
+.terms-email {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.terms-email:hover {
+  text-decoration: underline;
+}
+
+/* ✅ Footer */
+.terms-footer {
+  text-align: center;
+  padding: 15px;
+  background: #001f3f;
+  color: white;
+  margin-top: auto;
+}
+
+/* ✅ Footer Navigation */
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 10px;
+}
+
+/* ✅ Footer Links */
+.footer-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+.footer-link:hover {
+  color: #4CAF50; /* Green hover effect */
+}
+
+/* ✅ Separator between links */
+.footer-separator {
+  color: white;
+  font-weight: bold;
+}

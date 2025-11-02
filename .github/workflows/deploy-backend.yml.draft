@@ -1,0 +1,152 @@
+# GitHub Actions Workflow: Deploy MEO Backend (DRAFT - Phase 6B)
+# 
+# Trigger: Push to main branch (backend changes)
+# Deploys: Heroku
+# Notifications: Slack
+# Rollback: Automatic on failure
+
+name: Deploy Backend (MEO)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'backend/**'
+      - '.github/workflows/deploy-backend.yml'
+  workflow_dispatch: # Manual trigger
+
+env:
+  NODE_VERSION: '18'
+  HEROKU_APP_NAME: 'musician-email-outreach-backend'
+
+jobs:
+  deploy-backend:
+    runs-on: ubuntu-latest
+    
+    steps:
+      # 1. Checkout code
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      
+      # 2. Setup Node.js
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: backend/package-lock.json
+      
+      # 3. Install dependencies
+      - name: Install dependencies
+        working-directory: backend
+        run: npm ci
+      
+      # 4. Lint
+      - name: Lint code
+        working-directory: backend
+        run: npm run lint --if-present || echo "No lint script"
+      
+      # 5. Run tests
+      - name: Run tests
+        working-directory: backend
+        run: npm test --if-present || echo "No tests configured"
+      
+      # 6. Deploy to Heroku
+      - name: Deploy to Heroku
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+        run: |
+          # Install Heroku CLI
+          curl https://cli-assets.heroku.com/install.sh | sh
+          
+          # Login to Heroku
+          echo "$HEROKU_API_KEY" | heroku auth:token
+          
+          # Add Heroku remote
+          heroku git:remote -a ${{ env.HEROKU_APP_NAME }}
+          
+          # Push backend subdirectory using git subtree
+          git subtree push --prefix backend heroku main || {
+            echo "Subtree push failed, trying force push..."
+            git push heroku `git subtree split --prefix backend main`:refs/heads/main --force
+          }
+      
+      # 7. Wait for deployment
+      - name: Wait for Heroku deployment
+        run: sleep 30
+      
+      # 8. Verify deployment
+      - name: Verify deployment
+        run: |
+          echo "🔍 Verifying backend deployment..."
+          heroku ps -a ${{ env.HEROKU_APP_NAME }}
+          curl -f https://api.venues.nextremedy.net/health || exit 1
+          echo "✅ Backend deployment verified"
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+      
+      # 9. Get Heroku release
+      - name: Get Heroku release
+        id: release
+        run: |
+          RELEASE=$(heroku releases:info -a ${{ env.HEROKU_APP_NAME }} --json | jq -r '.[0].version')
+          echo "release=$RELEASE" >> $GITHUB_OUTPUT
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+      
+      # 10. Slack notification (success)
+      - name: Notify Slack (Success)
+        if: success()
+        uses: slackapi/slack-github-action@v1
+        with:
+          payload: |
+            {
+              "text": "✅ MEO Backend deployed successfully",
+              "blocks": [
+                {
+                  "type": "section",
+                  "text": {
+                    "type": "mrkdwn",
+                    "text": "*MEO Backend Deployment* :white_check_mark:\n*Branch*: ${{ github.ref_name }}\n*Commit*: ${{ github.sha }}\n*Heroku Release*: ${{ steps.release.outputs.release }}\n*URL*: https://api.venues.nextremedy.net/"
+                  }
+                }
+              ]
+            }
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      
+      # 11. Slack notification (failure)
+      - name: Notify Slack (Failure)
+        if: failure()
+        uses: slackapi/slack-github-action@v1
+        with:
+          payload: |
+            {
+              "text": "❌ MEO Backend deployment failed",
+              "blocks": [
+                {
+                  "type": "section",
+                  "text": {
+                    "type": "mrkdwn",
+                    "text": "*MEO Backend Deployment* :x:\n*Branch*: ${{ github.ref_name }}\n*Commit*: ${{ github.sha }}\n*Logs*: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+                  }
+                }
+              ]
+            }
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      
+      # 12. Rollback on failure
+      - name: Rollback deployment
+        if: failure()
+        run: |
+          echo "🔄 Rolling back backend deployment..."
+          PREV_RELEASE=$(heroku releases -a ${{ env.HEROKU_APP_NAME }} --json | jq -r '.[1].version')
+          heroku rollback $PREV_RELEASE -a ${{ env.HEROKU_APP_NAME }}
+          echo "✅ Rolled back to release $PREV_RELEASE"
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+

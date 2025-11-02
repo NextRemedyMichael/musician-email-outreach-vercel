@@ -1,0 +1,227 @@
+/* SubscribePage.css */
+
+/* Force full-page white background ONLY for /subscribe */
+body.subscribe-page {
+  background: #ffffff !important;
+  background-image: none !important;
+  min-height: 100vh;
+}
+
+/* Ensure the entire page wrapper is white */
+body.subscribe-page #root {
+  background-color: #ffffff !important;
+}
+
+.subscribe-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff !important;
+  min-height: 100vh; /* Ensure it covers full height */
+}
+
+.return-button {
+  margin-bottom: 2rem;
+  background-color: #4a6bff;
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(74, 107, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.return-button:hover {
+  background-color: #3a5bef;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(74, 107, 255, 0.3);
+}
+
+.subscribe-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.subscribe-header .ant-typography {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.subscribe-header .subtitle {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  display: block;
+}
+
+.pricing-row {
+  margin-top: 2rem;
+}
+
+.pricing-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  border: none;
+  overflow: hidden;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.pricing-card.recommended {
+  border: 2px solid #4a6bff;
+  position: relative;
+}
+
+.card-header {
+  text-align: center;
+  padding: 1rem 0;
+  position: relative;
+}
+
+.card-header .ant-typography {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.recommended-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #4a6bff;
+  color: white;
+  padding: 0.25rem 1rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-bottom-left-radius: 12px;
+  text-transform: uppercase;
+}
+
+.price {
+  margin: 1rem 0;
+}
+
+.price .amount {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #4a6bff;
+}
+
+.price .period {
+  font-size: 1rem;
+  color: #7f8c8d;
+  margin-left: 0.25rem;
+}
+
+.features-list {
+  margin: 1.5rem 0;
+  flex-grow: 1;
+}
+
+.features-list .ant-list-item {
+  padding: 0.5rem 0;
+  border-bottom: none !important;
+  color: #34495e;
+}
+
+.check-icon {
+  color: #4a6bff;
+  margin-right: 0.5rem;
+}
+
+.subscribe-button {
+  background-color: #4a6bff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  height: 42px;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+.subscribe-button:hover {
+  background-color: #3a5bef;
+  transform: translateY(-1px);
+}
+
+.subscribe-button.recommended-button {
+  background-color: #4a6bff;
+}
+
+.subscribe-button.recommended-button:hover {
+  background-color: #3a5bef;
+}
+
+.payment-modal .ant-modal-content {
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.payment-modal .ant-modal-header {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.payment-modal .ant-modal-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.price-input {
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #4a6bff;
+  text-align: center;
+}
+
+/* Stripe Card Element styling */
+.StripeElement {
+  padding: 12px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  background-color: white;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.StripeElement--focus {
+  border-color: #4a6bff;
+  box-shadow: 0 0 0 2px rgba(74, 107, 255, 0.2);
+}
+
+.StripeElement--invalid {
+  border-color: #ff4d4f;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .pricing-card {
+    margin-bottom: 1.5rem;
+  }
+  
+  .subscribe-header .ant-typography {
+    font-size: 1.75rem;
+  }
+  
+  .price .amount {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .subscribe-container {
+    padding: 1rem;
+  }
+  
+  .subscribe-header {
+    margin-bottom: 1.5rem;
+  }
+}

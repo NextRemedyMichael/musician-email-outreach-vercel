@@ -1,0 +1,196 @@
+/* Container for the payment page */
+.payment-page-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1); /* Translucent white overlay like AFC */
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: white;
+  width: 90%;
+  box-sizing: border-box;
+}
+
+/* Payment page header */
+.payment-page-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #fff;
+  font-size: 22px; /* Slightly larger like AFC */
+  font-weight: 700; /* Bold white text like AFC */
+}
+
+/* Payment form */
+.payment-form {
+  background: rgba(255, 255, 255, 0.1) !important;
+  padding: 20px !important;
+  border-radius: 8px !important;
+  min-height: 300px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+
+/* Input field styling */
+.payment-form-input {
+  width: 100%;
+  padding: 12px 16px; /* Increased padding like AFC */
+  border: 1px solid rgba(255, 255, 255, 0.4); /* White outline like AFC */
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1); /* Tinted background */
+  color: white;
+  margin-bottom: 10px;
+  font-weight: 600; /* Bolder text like AFC */
+}
+
+.payment-form-input::placeholder {
+  color: white; /* White placeholder text like AFC */
+  font-weight: 600; /* Bold placeholders */
+}
+
+.payment-form-input:disabled {
+  background: rgba(255, 255, 255, 0.05);
+  color: white; /* Bold white text for disabled fields (Amount) */
+  font-weight: 700; /* Extra bold for Amount value */
+}
+
+/* Stripe CardElement styling */
+.StripeElement {
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.4); /* White outline like AFC */
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 10px;
+}
+
+/* Form labels */
+.ant-form-item-label > label {
+  color: white !important;
+  font-weight: 700 !important; /* Bold labels like AFC */
+}
+
+/* Ant Design form overrides for white text on gradient (like AFC) */
+.payment-page-container .ant-form-item-label > label {
+  color: white !important;
+  font-weight: 700 !important;
+}
+
+.payment-page-container .ant-input {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important; /* White outline */
+  color: white !important;
+  padding: 12px 16px !important; /* Increased padding */
+  font-weight: 600 !important; /* Bolder text */
+}
+
+.payment-page-container .ant-input::placeholder {
+  color: white !important; /* White placeholder text */
+  font-weight: 600 !important;
+}
+
+.payment-page-container .ant-input:focus {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2) !important;
+}
+
+.payment-page-container .ant-input:disabled {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: white !important; /* White text for disabled Amount field */
+  font-weight: 700 !important; /* Extra bold for Amount value */
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+
+.payment-page-container .ant-btn {
+  background-color: #1890ff !important; /* Ant Design primary blue */
+  border-color: #1890ff !important;
+  color: white !important;
+  height: 40px !important;
+  font-weight: 700 !important; /* Bold button text */
+}
+
+.payment-page-container .ant-btn:hover {
+  background-color: #40a9ff !important; /* Lighter blue on hover */
+  border-color: #40a9ff !important;
+}
+
+.payment-page-container .ant-btn:focus {
+  background-color: #1890ff !important;
+  border-color: #1890ff !important;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2) !important;
+}
+
+/* Additional form styling to ensure proper spacing (like AFC) */
+.payment-page-container .ant-form-item {
+  margin-bottom: 24px !important;
+}
+
+.payment-page-container .ant-form-item-label {
+  margin-bottom: 8px !important;
+}
+
+.payment-page-container .ant-input {
+  height: 40px !important;
+  font-size: 16px !important;
+}
+
+.payment-page-container .ant-btn {
+  height: 40px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  margin-top: 20px !important;
+}
+
+/* Override any global styles that might interfere */
+.payment-page-container * {
+  box-sizing: border-box !important;
+}
+
+/* Submit button */
+.payment-submit-btn {
+  width: 100%;
+  height: 40px;
+  background: #4caf50 !important;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 16px;
+  font-weight: 700; /* Bold button text like AFC */
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.payment-submit-btn:hover {
+  background: #45a049 !important;
+  transform: translateY(-1px);
+}
+
+.payment-submit-btn:active {
+  transform: translateY(0);
+}
+
+.payment-error {
+  text-align: center;
+  color: #ff4d4f;
+  background: rgba(255, 77, 79, 0.1);
+  padding: 15px;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.card-wrapper {
+  position: relative;
+}
+
+.card-disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .payment-page-container {
+    margin: 20px;
+    padding: 20px;
+  }
+}

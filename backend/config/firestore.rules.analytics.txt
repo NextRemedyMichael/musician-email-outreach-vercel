@@ -1,0 +1,135 @@
+/**
+ * FIRESTORE SECURITY RULES FOR ANALYTICS (Phase 6A)
+ * 
+ * These rules should be ADDED to your existing firestore.rules file
+ * 
+ * Collection Structure:
+ * /analytics/{campaignId} - Campaign-level analytics
+ * /analytics/users/{userId}/{document} - User-level analytics
+ * /analytics/aggregates/{document} - Global aggregates
+ * 
+ * Security:
+ * - Users can only read their own campaign/user analytics
+ * - Only backend (Admin SDK) can write analytics
+ * - Global aggregates are readable by all authenticated users
+ * - sendLog is immutable (no updates/deletes)
+ */
+
+// Add these rules to your firestore.rules file:
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ========================================
+    // ANALYTICS COLLECTION
+    // ========================================
+    
+    // Campaign-level analytics
+    match /analytics/{campaignId} {
+      // Users can read analytics for campaigns they own
+      allow read: if request.auth != null 
+        && exists(/databases/$(database)/documents/campaigns/$(campaignId))
+        && get(/databases/$(database)/documents/campaigns/$(campaignId)).data.userId == request.auth.uid;
+      
+      // Only backend service can write (via Admin SDK)
+      // Client writes are not allowed
+      allow write: if false;
+    }
+    
+    // User-level analytics aggregates
+    match /analytics/users/{userId}/{document=**} {
+      // Users can read their own user-level analytics
+      allow read: if request.auth != null && request.auth.uid == userId;
+      
+      // Only backend service can write
+      allow write: if false;
+    }
+    
+    // Global platform aggregates
+    match /analytics/aggregates/{document=**} {
+      // All authenticated users can read global stats
+      allow read: if request.auth != null;
+      
+      // Only backend service can write
+      allow write: if false;
+    }
+    
+    // ========================================
+    // SENDLOG COLLECTION (Immutable)
+    // ========================================
+    
+    // SendLog entries are append-only from backend
+    // No updates or deletes allowed
+    match /sendLog/{logId} {
+      // Users can read their own send logs
+      allow read: if request.auth != null 
+        && resource.data.userId == request.auth.uid;
+      
+      // Only backend can create (append-only)
+      // No client writes, updates, or deletes
+      allow create: if false;
+      allow update: if false;
+      allow delete: if false;
+    }
+    
+    // SendLog subcollection under campaigns (legacy support)
+    match /campaigns/{campaignId}/sendLog/{logId} {
+      // Users can read send logs for their campaigns
+      allow read: if request.auth != null 
+        && get(/databases/$(database)/documents/campaigns/$(campaignId)).data.userId == request.auth.uid;
+      
+      // Only backend can create (append-only)
+      allow create: if false;
+      allow update: if false;
+      allow delete: if false;
+    }
+  }
+}
+
+/**
+ * HOW TO DEPLOY THESE RULES:
+ * 
+ * 1. Copy the rules above (between the match blocks)
+ * 2. Open your firebase console → Firestore Database → Rules tab
+ * 3. Add the rules to your existing rules file
+ * 4. Click "Publish" to deploy
+ * 
+ * OR via Firebase CLI:
+ * 
+ * 1. Edit firestore.rules file in your project
+ * 2. Run: firebase deploy --only firestore:rules
+ * 
+ * IMPORTANT:
+ * - These rules are READ-ONLY from client side
+ * - All writes must come from backend (Admin SDK)
+ * - This ensures data integrity and prevents tampering
+ */
+
+/**
+ * TESTING YOUR RULES:
+ * 
+ * Firebase Console → Firestore → Rules → "Rules Playground"
+ * 
+ * Test 1: User reads their own campaign analytics
+ * - Location: /analytics/campaign123
+ * - Auth: Authenticated user (UID matches campaign.userId)
+ * - Expected: ALLOW
+ * 
+ * Test 2: User tries to read another user's campaign analytics
+ * - Location: /analytics/campaign456
+ * - Auth: Authenticated user (UID does NOT match campaign.userId)
+ * - Expected: DENY
+ * 
+ * Test 3: User tries to write analytics
+ * - Location: /analytics/campaign123
+ * - Auth: Authenticated user
+ * - Operation: write
+ * - Expected: DENY (only backend can write)
+ * 
+ * Test 4: User reads global aggregates
+ * - Location: /analytics/aggregates/daily/2025-10-23
+ * - Auth: Authenticated user
+ * - Expected: ALLOW
+ */
+
